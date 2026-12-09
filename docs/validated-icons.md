@@ -43,7 +43,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Document Viewer | squircle drawing from Yaru | `org.gnome.Papers` |
 | Ear Tag | on a white plate | `app.drey.EarTag` |
 | Eclipse | on the cream plate | `haru-eclipse_eclipse` |
-| Eloquent | on a plate in its own colour | `re.sonny.Eloquent` |
+| Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
 | Files | on the cream plate | `org.gnome.Nautilus` |

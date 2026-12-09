@@ -76,6 +76,7 @@ terminal_bottom = "#3A1A38"
 # 9 Dec 2026: squircle drawings from the apps' own icons (tools/own-art.py)
 "io.gitlab.theevilskeleton.Upscaler" = "art"  # Upscaler: the picture fills the squircle
 "org.gnome.gitlab.somas.Apostrophe" = "art"  # Apostrophe: the white keyboard fills the squircle
+"re.sonny.Eloquent" = "art"  # Eloquent: the typewriter's body fills the lower half, mint plate above
 "org.libreoffice.LibreOffice.math" = "art"
 # Round 8 (17 Nov 2026): Yaru's drawings filling the squircle (tools/make-art.py)
 "org.gnome.Totem" = "art"                    # Videos
@@ -274,11 +275,6 @@ plate_bottom = "#EAEAEC"
 style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#EAEAEC"
-
-[overrides."re.sonny.Eloquent"]  # Eloquent: light plate from its own colour
-style = "logo"
-plate_top = "#D6F5F2"
-plate_bottom = "#B5E3DE"
 
 [overrides."com.github.johnfactotum.Foliate"]  # Foliate: light plate from its own colour
 style = "logo"

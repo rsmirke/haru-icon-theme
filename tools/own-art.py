@@ -6,6 +6,9 @@ top-level element of the app's SVG is either
   uniform  - pictogram, exact proportions, about the tile centre,
   fill     - replaced by a rectangle of its own fill reaching the tile edge,
   drop     - left out (e.g. the tile's own shadow or housing).
+Optional: plate = (top, bottom) colours drawn behind everything, and
+fill_from = the y (in the app's drawing) where a fill element starts, so it
+fills the squircle only from that edge down.
 Elements are addressed by their index among the drawable top-level children
 (of the first <g> when the drawing is wrapped in one).
 
@@ -52,6 +55,10 @@ ICONS = {
     # The drawing sits in a group that stretches y by 1.0367 (+1.633), hence the tile's y values
     "io.gitlab.theevilskeleton.Upscaler": dict(tile=(15.508, 12.33, 112.493, 102.235), stretch={3, 4, 6, 7},
                                                drop={0, 1, 2}),
+    # the typewriter's teal body runs to the edges and bottom; above it, the mint plate Eloquent had before.
+    # Paper, roller, keys and check badge unchanged
+    "re.sonny.Eloquent": dict(tile=(12, 2, 116, 116), fill={10}, fill_from=60, drop={0}, stretch={24},
+                              scale=0.84, plate=("#D6F5F2", "#B5E3DE")),
     "org.gnome.Resources": dict(tile=(12, 20, 116, 124), fill={1}, drop={0}, scale=0.8, offset=(0, -1)),
 }
 
@@ -92,6 +99,13 @@ def compose(name, cfg, src, out):
     cp = ET.SubElement(d, f"{{{SVG}}}clipPath", {"id": "tc"})
     ET.SubElement(cp, f"{{{SVG}}}use", {"href": "#tq"})
     out_svg.append(d)
+    if "plate" in cfg:
+        grad = ET.SubElement(d, f"{{{SVG}}}linearGradient", {"id": "pl", "x1": "0", "y1": "7", "x2": "0", "y2": "121",
+                                                              "gradientUnits": "userSpaceOnUse"})
+        for off, col in zip(("0", "1"), cfg["plate"]):
+            ET.SubElement(grad, f"{{{SVG}}}stop", {"offset": off, "stop-color": col})
+        g = ET.SubElement(out_svg, f"{{{SVG}}}g", {"clip-path": "url(#tc)"})
+        ET.SubElement(g, f"{{{SVG}}}rect", {"x": "0", "y": "0", "width": "128", "height": "128", "fill": "url(#pl)"})
     bbox_defs = defs
     for i, e in enumerate(drawable):
         if i in cfg.get("drop", ()):
@@ -101,8 +115,9 @@ def compose(name, cfg, src, out):
             fill = e.attrib.get("fill") or dict(kv.split(":", 1) for kv in e.attrib.get("style", "").split(";")
                                                  if ":" in kv).get("fill", "#000")
             g = ET.SubElement(out_svg, f"{{{SVG}}}g", {"clip-path": "url(#tc)"})
-            ET.SubElement(g, f"{{{SVG}}}rect", {"x": "0", "y": "0", "width": "128", "height": "128",
-                                                "fill": fill})
+            top = uy + s * cfg["fill_from"] if "fill_from" in cfg else 0
+            ET.SubElement(g, f"{{{SVG}}}rect", {"x": "0", "y": f"{top:g}", "width": "128",
+                                                "height": f"{128 - top:g}", "fill": fill})
             continue
         if i in cfg.get("stretch", ()):
             g = ET.SubElement(out_svg, f"{{{SVG}}}g", {"clip-path": "url(#tc)"})
