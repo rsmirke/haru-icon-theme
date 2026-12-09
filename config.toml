@@ -73,6 +73,9 @@ terminal_bottom = "#3A1A38"
 "org.libreoffice.LibreOffice.impress" = "art"
 "org.libreoffice.LibreOffice.draw" = "art"
 "org.libreoffice.LibreOffice.base" = "art"
+# 9 Dec 2026: squircle drawings from the apps' own icons (tools/own-art.py)
+"io.gitlab.theevilskeleton.Upscaler" = "art"  # Upscaler: the picture fills the squircle
+"org.gnome.gitlab.somas.Apostrophe" = "art"  # Apostrophe: the white keyboard fills the squircle
 "org.libreoffice.LibreOffice.math" = "art"
 # Round 8 (17 Nov 2026): Yaru's drawings filling the squircle (tools/make-art.py)
 "org.gnome.Totem" = "art"                    # Videos
@@ -312,13 +315,6 @@ rim_bottom_alpha = 0.18
 style = "logo"
 plate_checker = ["#D8B48A", "#A97D56"]
 checker_size = 4
-
-[overrides."org.gnome.gitlab.somas.Apostrophe"]  # Apostrophe: soft black plate, brighter rim (14 Nov 2026)
-style = "logo"
-plate_top = "#3C3C3F"
-plate_bottom = "#1A1A1C"
-rim_top_alpha = 0.45
-rim_bottom_alpha = 0.18
 
 [overrides."org.gnome.Characters"]  # Characters (final, 17 Nov 2026): its Arabic letter touches the tile edge, so keep the edge as drawn
 style = "filled"

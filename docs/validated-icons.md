@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 107 icons**
+**Validated: 108 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -17,7 +17,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Adwaita Demo | squircle drawing from the app's own icon | `org.gnome.Adwaita1.Demo` |
 | AisleRiot Solitaire | on a card-table green plate | `org.gnome.Aisleriot` |
 | Anki | squircle drawing from the app's own icon (built on this laptop only) | `net.ankiweb.Anki` |
-| Apostrophe | on a soft black plate | `org.gnome.gitlab.somas.Apostrophe` |
+| Apostrophe | squircle drawing from the app's own icon | `org.gnome.gitlab.somas.Apostrophe` |
 | App Center | squircle drawing from Yaru | `haru-snap-store_snap-store` |
 | App Icon Preview | squircle drawing from the app's own icon | `org.gnome.design.AppIconPreview` |
 | Audio Player | on a plate in its own colour | `org.gnome.Decibels` |
@@ -111,6 +111,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Terminal | squircle drawing from Yaru | `org.gnome.Ptyxis` |
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |
 | Transmission | squircle drawing from Yaru | `com.transmissionbt.Transmission` |
+| Upscaler | squircle drawing from the app's own icon | `io.gitlab.theevilskeleton.Upscaler` |
 | Video Downloader | squircle drawing from the app's own icon | `com.github.unrud.VideoDownloader` |
 | Video Player | squircle drawing from Yaru | `org.gnome.Showtime` |
 | Videos | squircle drawing from Yaru | `org.gnome.Totem` |

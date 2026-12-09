@@ -48,6 +48,10 @@ ICONS = {
     # the card's grey gradient and shine fill the squircle (its black outline is dropped); stars unchanged.
     # Brand icon: built on your own machine only, into ~/.config/haru/art (see config.user.toml)
     "net.ankiweb.Anki": dict(tile=(6, 2.5, 27, 30.5), stretch={1, 5}, drop={0}),
+    # the dark picture fills the squircle (frame and metal base dropped); flower, scan line and tint unchanged.
+    # The drawing sits in a group that stretches y by 1.0367 (+1.633), hence the tile's y values
+    "io.gitlab.theevilskeleton.Upscaler": dict(tile=(15.508, 12.33, 112.493, 102.235), stretch={3, 4, 6, 7},
+                                               drop={0, 1, 2}),
     "org.gnome.Resources": dict(tile=(12, 20, 116, 124), fill={1}, drop={0}, scale=0.8, offset=(0, -1)),
 }
 
