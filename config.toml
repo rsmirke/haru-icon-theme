@@ -90,7 +90,6 @@ terminal_bottom = "#3A1A38"
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
 "org.gnome.clocks" = "logo"                  # Clocks
-"org.gnome.baobab" = "logo"                  # Disk Usage Analyzer
 "org.gnome.font-viewer" = "filled"           # Fonts
 "com.mattjakeman.ExtensionManager" = "filled"
 "preferences-system-network" = "logo"        # Advanced Network Configuration
@@ -261,6 +260,13 @@ style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#EAEAEC"
 
+
+[overrides."org.gnome.baobab"]  # Disk Usage Analyzer: soft black plate, like Disks (10 Dec 2026)
+style = "logo"
+plate_top = "#3C3C3F"
+plate_bottom = "#1A1A1C"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
 
 [overrides."org.gnome.DiskUtility"]  # Disks: Yaru icon on soft black, brighter rim (14 Nov 2026)
 style = "logo"

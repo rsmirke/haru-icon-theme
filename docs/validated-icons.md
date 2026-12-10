@@ -37,7 +37,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
 | Dialect | on a white plate | `app.drey.Dialect` |
 | Discord | its round shape fills the squircle | `haru-discord_discord` |
-| Disk Usage Analyzer | on the cream plate | `org.gnome.baobab` |
+| Disk Usage Analyzer | on a soft black plate | `org.gnome.baobab` |
 | Disks | on a soft black plate | `org.gnome.DiskUtility` |
 | Document Scanner | squircle drawing from Yaru | `org.gnome.SimpleScan` |
 | Document Viewer | squircle drawing from Yaru | `org.gnome.Papers` |
