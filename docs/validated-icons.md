@@ -87,7 +87,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | NVIDIA X Server Settings | squircle drawing from Yaru | `nvidia-settings` |
 | OBS Studio | its round shape fills the squircle | `haru-obs-studio_obs-studio` |
 | Obsidian | fills the squircle | `haru-obsidian_obsidian` |
-| Passwords and Keys | on a grey plate | `org.gnome.seahorse.Application` |
+| Passwords and Keys | its ring fills the squircle | `org.gnome.seahorse.Application` |
 | Proton Calendar | fills the squircle | `haru-io.github.zaedus.spider.lojouofrzn` |
 | Proton Drive | fills the squircle | `haru-io.github.zaedus.spider.nwevjqyllu` |
 | Proton Mail | fills the squircle | `haru-proton-mail_proton-mail` |

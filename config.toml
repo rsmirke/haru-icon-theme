@@ -219,10 +219,8 @@ plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 
 
-[overrides."org.gnome.seahorse.Application"]  # Passwords and Keys
-style = "logo"
-plate_top = "#7C7B82"
-plate_bottom = "#46454C"
+[overrides."org.gnome.seahorse.Application"]  # Passwords and Keys: the lock's two-tone ring fills the squircle (10 Dec 2026)
+style = "disc"
 
 
 [overrides."org.gnome.Settings"]  # Settings: plate = the gear's own dark disc (16 Nov 2026)
