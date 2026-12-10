@@ -109,7 +109,6 @@ terminal_bottom = "#3A1A38"
 "com.google.Chrome" = "logo"                             # Google Chrome
 "com.usebottles.bottles" = "logo"                        # Bottles
 "gvim" = "logo"                                          # Vim
-"haru-eclipse_eclipse" = "logo"                          # Eclipse
 "haru-firefox_firefox" = "logo"                          # Firefox
 "haru-firmware-updater_firmware-updater" = "filled"      # Firmware Updater
 "haru-io.github.zaedus.spider.lojouofrzn" = "filled"     # Proton Calendar (web app)
@@ -209,6 +208,11 @@ plate_bottom = "#1D5A2C"
 rim_top_alpha = 0.45
 rim_bottom_alpha = 0.18
 
+[overrides."haru-eclipse_eclipse"]  # Eclipse (snap): white plate (10 Dec 2026)
+style = "logo"
+plate_top = "#FFFFFF"
+plate_bottom = "#F0F0F0"
+
 [overrides."it.mijorus.gearlever"]  # Gear Lever: white plate (16 Nov 2026)
 style = "logo"
 plate_top = "#FFFFFF"
@@ -231,10 +235,10 @@ style = "logo"
 plate_top = "#434343"
 plate_bottom = "#777777"
 
-[overrides."org.gnome.Sysprof"]  # Sysprof
+[overrides."org.gnome.Sysprof"]  # Sysprof: plate in the dial's own inner light grey (10 Dec 2026)
 style = "logo"
-plate_top = "#7C7B82"
-plate_bottom = "#46454C"
+plate_top = "#EEEEEE"
+plate_bottom = "#E2E2E2"
 
 
 

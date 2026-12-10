@@ -42,7 +42,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Document Scanner | squircle drawing from Yaru | `org.gnome.SimpleScan` |
 | Document Viewer | squircle drawing from Yaru | `org.gnome.Papers` |
 | Ear Tag | on a white plate | `app.drey.EarTag` |
-| Eclipse | on the cream plate | `haru-eclipse_eclipse` |
+| Eclipse | on a white plate | `haru-eclipse_eclipse` |
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
@@ -107,7 +107,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Steam | its round shape fills the squircle | `com.valvesoftware.Steam` |
 | Sudoku | fills the squircle | `io.github.sepehr_rs.Sudoku` |
 | Sudoku | fills the squircle | `org.gnome.Sudoku` |
-| Sysprof | on a grey plate | `org.gnome.Sysprof` |
+| Sysprof | on a light grey plate | `org.gnome.Sysprof` |
 | Terminal | squircle drawing from Yaru | `org.gnome.Ptyxis` |
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |
 | Transmission | squircle drawing from Yaru | `com.transmissionbt.Transmission` |
