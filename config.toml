@@ -89,10 +89,8 @@ terminal_bottom = "#3A1A38"
 "org.gnome.Nautilus" = "logo"                # Files
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
-"org.gnome.clocks" = "logo"                  # Clocks
 "org.gnome.font-viewer" = "filled"           # Fonts
 "com.mattjakeman.ExtensionManager" = "filled"
-"preferences-system-network" = "logo"        # Advanced Network Configuration
 # Round 9 (17 Nov 2026)
 "org.gnome.Evolution" = "art"                # Yaru's mail drawing, envelope fills the squircle
 "org.gnome.Builder" = "art"
@@ -233,10 +231,13 @@ style = "logo"
 plate_top = "#434343"
 plate_bottom = "#777777"
 
-[overrides."org.gnome.Sysprof"]  # Sysprof: plate in the dial's own inner light grey (10 Dec 2026)
-style = "logo"
-plate_top = "#EEEEEE"
-plate_bottom = "#E2E2E2"
+[overrides."org.gnome.Sysprof"]  # Sysprof: the dial's grey ring becomes the squircle (10 Dec 2026)
+style = "disc"
+disc_inset = 0.89
+disc_fill = "#C3C3C3"
+
+[overrides."org.gnome.clocks"]  # Clocks: the face fills the squircle (10 Dec 2026)
+style = "disc"
 
 
 
@@ -260,12 +261,11 @@ plate_top = "#FFFFFF"
 plate_bottom = "#EAEAEC"
 
 
-[overrides."org.gnome.baobab"]  # Disk Usage Analyzer: soft black plate, like Disks (10 Dec 2026)
-style = "logo"
-plate_top = "#3C3C3F"
-plate_bottom = "#1A1A1C"
-rim_top_alpha = 0.45
-rim_bottom_alpha = 0.18
+[overrides."preferences-system-network"]  # Advanced Network Configuration: the globe fills the squircle (10 Dec 2026)
+style = "disc"
+
+[overrides."org.gnome.baobab"]  # Disk Usage Analyzer: the pie fills the squircle (10 Dec 2026)
+style = "disc"
 
 [overrides."org.gnome.DiskUtility"]  # Disks: Yaru icon on soft black, brighter rim (14 Nov 2026)
 style = "logo"

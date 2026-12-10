@@ -13,7 +13,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
 | App | Look | Icon name |
 |---|---|---|
-| Advanced Network Configuration | on the cream plate | `preferences-system-network` |
+| Advanced Network Configuration | its globe fills the squircle | `preferences-system-network` |
 | Adwaita Demo | squircle drawing from the app's own icon | `org.gnome.Adwaita1.Demo` |
 | AisleRiot Solitaire | on a card-table green plate | `org.gnome.Aisleriot` |
 | Anki | squircle drawing from the app's own icon (built on this laptop only) | `net.ankiweb.Anki` |
@@ -32,12 +32,12 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Characters | fills the squircle | `org.gnome.Characters` |
 | Chess | on a wooden chessboard plate | `org.gnome.Chess` |
 | Claude | fills the squircle | `claude-desktop` |
-| Clocks | on the cream plate | `org.gnome.clocks` |
+| Clocks | its face fills the squircle | `org.gnome.clocks` |
 | Contacts | squircle drawing from Yaru | `org.gnome.Contacts` |
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
 | Dialect | on a white plate | `app.drey.Dialect` |
 | Discord | its round shape fills the squircle | `haru-discord_discord` |
-| Disk Usage Analyzer | on a soft black plate | `org.gnome.baobab` |
+| Disk Usage Analyzer | its pie fills the squircle | `org.gnome.baobab` |
 | Disks | on a soft black plate | `org.gnome.DiskUtility` |
 | Document Scanner | squircle drawing from Yaru | `org.gnome.SimpleScan` |
 | Document Viewer | squircle drawing from Yaru | `org.gnome.Papers` |
@@ -107,7 +107,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Steam | its round shape fills the squircle | `com.valvesoftware.Steam` |
 | Sudoku | fills the squircle | `io.github.sepehr_rs.Sudoku` |
 | Sudoku | fills the squircle | `org.gnome.Sudoku` |
-| Sysprof | on a light grey plate | `org.gnome.Sysprof` |
+| Sysprof | its dial fills the squircle | `org.gnome.Sysprof` |
 | Terminal | squircle drawing from Yaru | `org.gnome.Ptyxis` |
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |
 | Transmission | squircle drawing from Yaru | `com.transmissionbt.Transmission` |
