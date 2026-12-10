@@ -22,7 +22,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | App Icon Preview | squircle drawing from the app's own icon | `org.gnome.design.AppIconPreview` |
 | Audio Player | on a plate in its own colour | `org.gnome.Decibels` |
 | Backups | squircle drawing from Yaru | `org.gnome.DejaDup` |
-| Bazaar | on the cream plate | `io.github.kolunmi.Bazaar` |
+| Bazaar | squircle drawing from the app's own icon | `io.github.kolunmi.Bazaar` |
 | Bottles | on the cream plate | `com.usebottles.bottles` |
 | Boxes | on a dark grey plate | `org.gnome.Boxes` |
 | Builder | squircle drawing from Yaru | `org.gnome.Builder` |

@@ -9,6 +9,9 @@ top-level element of the app's SVG is either
 Optional: plate = (top, bottom) colours drawn behind everything, and
 fill_from = the y (in the app's drawing) where a fill element starts, so it
 fills the squircle only from that edge down.
+inner = dict(box=(x0, y0, x1, y1), items={...}, fill=colour): an opening inside
+the tile (Bazaar's drawer) shaped as a smaller squircle in the output's
+128 px frame, filled with fill, with those stretch elements drawn inside it.
 Elements are addressed by their index among the drawable top-level children
 (of the first <g> when the drawing is wrapped in one).
 
@@ -35,10 +38,13 @@ NONDRAW = {"defs", "metadata", "namedview", "title", "linearGradient", "radialGr
 ICONS = {
     # the keyboard's white body fills the squircle (its old bottom lip is dropped); keys unchanged
     "org.gnome.gitlab.somas.Apostrophe": dict(tile=(8, 28, 120, 112), fill={1}, drop={0}, scale=0.9),
-    # the stall's wood fills the squircle, the awning runs across the top; fruit unchanged
-    "io.github.kolunmi.Bazaar": dict(tile=(4, 12, 124, 112), fill={3}, drop={0, 1},
-                                     stretch={2, 4, 5, 6, 7, 13, 14, 15, 16, 17, 18, 19, 20},
-                                     scale=0.86, offset=(0, 6)),
+    # the stall's wood fills the squircle, the awning runs across the top; the drawer runs down to the
+    # bottom inside a light wood frame, its corners following the squircle (front plank dropped);
+    # fruit unchanged, nudged so the triangle stays inside the drawer
+    "io.github.kolunmi.Bazaar": dict(tile=(4, 12, 124, 112), fill={3}, drop={0, 1, 13, 14},
+                                     stretch={2, 4, 5, 6, 7, 15, 16, 17, 18, 19, 20},
+                                     scale=0.86, offset=(3, 2),
+                                     inner=dict(box=(21.5, 18, 106.5, 106.5), items={4, 6, 7}, fill="#986a44")),
     # the diamond's green-to-blue field fills the squircle; the white facets unchanged
     "org.gnome.Adwaita1.Demo": dict(tile=(9, 8, 119, 119), fill={0}, drop={4}, scale=0.95),
     "org.gnome.design.AppIconPreview": dict(tile=(8, 28, 120, 112), stretch={1, 2, 3, 5, 6}, drop={0, 4},
@@ -107,7 +113,21 @@ def compose(name, cfg, src, out):
         g = ET.SubElement(out_svg, f"{{{SVG}}}g", {"clip-path": "url(#tc)"})
         ET.SubElement(g, f"{{{SVG}}}rect", {"x": "0", "y": "0", "width": "128", "height": "128", "fill": "url(#pl)"})
     bbox_defs = defs
+    inner, g_in = cfg.get("inner"), None
+    if inner:
+        bx0, by0, bx1, by1 = inner["box"]
+        icp = ET.SubElement(d, f"{{{SVG}}}clipPath", {"id": "inner"})
+        ET.SubElement(icp, f"{{{SVG}}}path", {"d": ma.squircle_path(r=1, c=0, steps=720), "transform":
+                      f"matrix({(bx1 - bx0) / 2} 0 0 {(by1 - by0) / 2} {(bx0 + bx1) / 2} {(by0 + by1) / 2})"})
     for i, e in enumerate(drawable):
+        if inner and i in inner["items"]:
+            if g_in is None:
+                g_in = ET.SubElement(out_svg, f"{{{SVG}}}g", {"clip-path": "url(#inner)"})
+                ET.SubElement(g_in, f"{{{SVG}}}rect", {"x": "0", "y": "0", "width": "128", "height": "128",
+                                                       "fill": inner["fill"]})
+            ET.SubElement(g_in, f"{{{SVG}}}g", {"transform": f"matrix({sx} 0 0 {sy} {tx} {ty}) {hold_t}"}).append(
+                copy.deepcopy(e))
+            continue
         if i in cfg.get("drop", ()):
             continue
         if i in cfg.get("fill", ()):
