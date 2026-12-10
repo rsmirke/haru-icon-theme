@@ -207,8 +207,9 @@ plate_bottom = "#1D5A2C"
 rim_top_alpha = 0.45
 rim_bottom_alpha = 0.18
 
-[overrides."haru-eclipse_eclipse"]  # Eclipse (snap): white plate (10 Dec 2026)
+[overrides."haru-eclipse_eclipse"]  # Eclipse (snap): MacTahoe's drawing of the logo, on a white plate (10 Dec 2026)
 style = "logo"
+icon = "eclipse-logo-mactahoe.svg"  # art/, GPL-3.0 (see art/README.md)
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 

@@ -132,5 +132,8 @@ apps' own icons.
 
 - Artwork: [CC BY-SA 4.0](LICENSE_CCBYSA), like Yaru's icons.
 - Code and scripts: [GPL-3.0](COPYING).
+- `art/eclipse-logo-mactahoe.svg`: the Eclipse logo as drawn in
+  [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) by vinceliuice,
+  [GPL-3.0](COPYING).
 
 Not affiliated with Canonical, GNOME or Apple.

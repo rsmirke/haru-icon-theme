@@ -698,6 +698,8 @@ def generate(args):
         forced = override_opts(cfg, app, icon).get("icon")
         if forced:
             src, origin = Path(os.path.expanduser(forced)), "override"
+            if not src.is_absolute():
+                src = ART_DIR / src              # plain file names live in the theme's art/ folder
         if not icon and not src:
             report["missing"].append({"id": did, "name": app["name"], "why": "no Icon= line"})
             continue
@@ -718,6 +720,13 @@ def generate(args):
                 continue
             if not src:
                 src, origin = lookup.resolve(icon_name)
+        # an "icon" override keyed by the theme's own name for a snap launcher (haru-<id>) is only
+        # known now that icon_name is set
+        late = override_opts(cfg, app, icon_name).get("icon") if not forced else None
+        if late:
+            src, origin = Path(os.path.expanduser(late)), "override"
+            if not src.is_absolute():
+                src = ART_DIR / src
         if not src or not Path(src).exists():
             report["missing"].append({"id": did, "name": app["name"], "why": f"icon '{icon}' not found"})
             continue
