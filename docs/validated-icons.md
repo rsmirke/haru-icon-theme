@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 120 icons**
+**Validated: 127 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -54,21 +54,25 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
+| File Shredder | the dark bin is the squircle | `com.github.ADBeveridge.Raider` |
 | Files | Yaru's folder as Suru's white folder, on Suru's warm grey | `org.gnome.Nautilus` |
 | Firefox | on a white plate | `haru-firefox_firefox` |
 | Firmware Updater | fills the squircle | `haru-firmware-updater_firmware-updater` |
 | Flatseal | on a black plate | `com.github.tchx84.Flatseal` |
 | Foliate | on a plate in its own colour | `com.github.johnfactotum.Foliate` |
 | Fonts | fills the squircle | `org.gnome.font-viewer` |
+| Fretboard | its wooden neck fills the squircle | `dev.bragefuglseth.Fretboard` |
 | Gear Lever | on a white plate | `it.mijorus.gearlever` |
 | GitHub Desktop | fills the squircle | `io.github.shiftey.Desktop` |
 | GNU Image Manipulation Program | on the cream plate | `org.gimp.GIMP` |
 | Google Chrome | on the cream plate | `com.google.Chrome` |
 | Gradia | its gradient fills the squircle | `be.alexandervanhee.gradia` |
 | Help | squircle drawing from Yaru | `org.gnome.Yelp` |
+| Identity | its white window fills the squircle | `org.gnome.gitlab.YaLTeR.Identity` |
 | Image Viewer | squircle drawing from Yaru | `org.gnome.Loupe` |
 | ImageMagick (color depth=q16) | squircle drawing from the app's own icon | `display-im7.q16` |
 | Inkscape | on the cream plate | `org.inkscape.Inkscape` |
+| Keypunch | on a dark purple-grey plate | `no.bragefuglseth.Keypunch` |
 | Language Support | squircle drawing from Yaru | `preferences-desktop-locale` |
 | LibreOffice | squircle drawing from Yaru | `org.libreoffice.LibreOffice.startcenter` |
 | LibreOffice (.deb) | squircle drawing from Yaru | `libreoffice-startcenter` |
@@ -91,6 +95,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Metadata Cleaner | squircle drawing from the app's own icon | `io.gitlab.metadatacleaner.metadatacleaner` |
 | Micro | its round shape fills the squircle | `micro` |
 | Mines | fills the squircle | `org.gnome.Mines` |
+| Mousai | its gradient fills the squircle | `io.github.seadve.Mousai` |
 | Mousam | fills the squircle | `io.github.amit9838.mousam` |
 | Mudita Center | fills the squircle | `haru-mudita_center` |
 | Music | fills the squircle | `org.gnome.Music` |
@@ -110,6 +115,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Rhythmbox | squircle drawing from Yaru | `org.gnome.Rhythmbox3` |
 | Security Center | on a white plate | `haru-desktop-security-center_desktop-security-center` |
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |
+| Share Preview | its link card fills the squircle | `com.rafaelmardojai.SharePreview` |
 | Shotwell | squircle drawing from Yaru | `org.gnome.Shotwell` |
 | Signal | its colour fills the squircle | `org.signal.Signal` |
 | Software Updater | on a light grey plate | `system-software-update` |
@@ -124,6 +130,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |
 | Transmission | squircle drawing from Yaru | `com.transmissionbt.Transmission` |
 | Upscaler | squircle drawing from the app's own icon | `io.gitlab.theevilskeleton.Upscaler` |
+| Valuta | its banknote fills the squircle | `io.github.idevecore.Valuta` |
 | Video Downloader | squircle drawing from the app's own icon | `com.github.unrud.VideoDownloader` |
 | Video Player | squircle drawing from Yaru | `org.gnome.Showtime` |
 | Videos | squircle drawing from Yaru | `org.gnome.Totem` |

@@ -101,6 +101,12 @@ terminal_bottom = "#3A1A38"
 "dev.geopjr.Collision" = "art"               # Collision: its yellow block fills the squircle, lit from the top
 "re.sonny.Tangram" = "art"                   # Tangram: its pieces fill the squircle, lines carried to the edges
 "com.belmoussaoui.Obfuscate" = "art"         # Obfuscate: its blue card fills the squircle
+"dev.bragefuglseth.Fretboard" = "art"        # Fretboard: its wooden neck fills the squircle
+"org.gnome.gitlab.YaLTeR.Identity" = "art"   # Identity: its white window fills the squircle
+"io.github.seadve.Mousai" = "art"            # Mousai: its gradient fills the squircle
+"com.github.ADBeveridge.Raider" = "art"      # File Shredder: the dark bin is the squircle
+"io.github.idevecore.Valuta" = "art"         # Valuta: the banknote fills the squircle
+"com.rafaelmardojai.SharePreview" = "art"    # Share Preview: the link card fills the squircle
 "com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
@@ -344,3 +350,9 @@ plate_bottom = "#F0F0F0"
 style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
+
+[overrides."no.bragefuglseth.Keypunch"]  # Keypunch: on a dark purple-grey plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+logo_size = 0.86

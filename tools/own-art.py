@@ -69,6 +69,22 @@ ICONS = {
     # Obfuscate: the squircle is the card's own blue, so the card fills it; the cyan line runs top to bottom
     "com.belmoussaoui.Obfuscate": dict(tile=(8, 28, 120, 116), drop={0, 12}, stretch={8, 9, 10},
                                        plate=("#3584E4", "#3584E4"), scale=0.9),
+    # Fretboard: the wooden neck fills the squircle, frets across the full width
+    "dev.bragefuglseth.Fretboard": dict(tile=(16, 4, 112, 108), fill={1}, drop={0}, stretch={2, 3, 4, 5}, scale=0.9),
+    # Identity: the white window fills the squircle, tabs and picture centred
+    "org.gnome.gitlab.YaLTeR.Identity": dict(tile=(12, 12, 116, 116), fill={0}, drop={4}, scale=0.85, offset=(0, 1.76)),
+    # Mousai: the disc's gradient fills the squircle, note centred. NOTE: art/io.github.seadve.Mousai.svg then has
+    # the red overlay (gradient e) added by hand as a full rect over the fill; regenerating loses it.
+    "io.github.seadve.Mousai": dict(tile=(10, 9, 117, 117), fill={3}, drop={0, 1, 2, 4, 5}, scale=0.9, offset=(3.06, 2.5)),
+    # File Shredder: the dark bin is the squircle; paper and shreds centred
+    "com.github.ADBeveridge.Raider": dict(tile=(20, 8, 108, 116), drop={0, 4, 5, 14, 15, 16}, plate=("#3D3846", "#241F31"),
+                                          scale=0.85, offset=(0.294, 6.47)),
+    # Valuta: the top banknote fills the squircle, coins in the lower left
+    "io.github.idevecore.Valuta": dict(tile=(16, 28, 112, 90), fill={9}, drop={0, 1, 2, 3, 4, 5, 6, 7, 8, 13},
+                                       stretch={10, 11, 12, 14, 15}, scale=0.85),
+    # Share Preview: the link card fills the squircle. NOTE: art/com.rafaelmardojai.SharePreview.svg then has the
+    # picture's stretch changed by hand (bottom at y 84) and the two text lines moved down 6; regenerating undoes it.
+    "com.rafaelmardojai.SharePreview": dict(tile=(8, 28, 120, 112), fill={1}, drop={0}, stretch={2, 3}, scale=0.9),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.
