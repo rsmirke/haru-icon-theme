@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 119 icons**
+**Validated: 120 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -95,6 +95,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Mudita Center | fills the squircle | `haru-mudita_center` |
 | Music | fills the squircle | `org.gnome.Music` |
 | NVIDIA X Server Settings | squircle drawing from Yaru | `nvidia-settings` |
+| Obfuscate | its blue card fills the squircle | `com.belmoussaoui.Obfuscate` |
 | OBS Studio | its round shape fills the squircle | `haru-obs-studio_obs-studio` |
 | Obsidian | fills the squircle | `haru-obsidian_obsidian` |
 | Passwords and Keys | its ring fills the squircle | `org.gnome.seahorse.Application` |

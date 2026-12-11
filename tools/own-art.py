@@ -66,6 +66,9 @@ ICONS = {
     "re.sonny.Tangram": dict(tile=(12, 12, 116, 116), stretch={1, 2, 3, 4, 5, 6, 7, 8}, drop={0, 9}),
     # Boatswain: its dark deck fills the squircle, keys larger
     "com.feaneron.Boatswain": dict(tile=(8, 28, 120, 100), fill={2}, drop={0, 1}, scale=0.95),
+    # Obfuscate: the squircle is the card's own blue, so the card fills it; the cyan line runs top to bottom
+    "com.belmoussaoui.Obfuscate": dict(tile=(8, 28, 120, 116), drop={0, 12}, stretch={8, 9, 10},
+                                       plate=("#3584E4", "#3584E4"), scale=0.9),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.
