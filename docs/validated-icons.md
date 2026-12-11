@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 169 icons**
+**Validated: 170 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -91,6 +91,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Identity | its white window fills the squircle | `org.gnome.gitlab.YaLTeR.Identity` |
 | Image Viewer | squircle drawing from Yaru | `org.gnome.Loupe` |
 | ImageMagick (color depth=q16) | squircle drawing from the app's own icon | `display-im7.q16` |
+| Impression | on a dark plate | `io.gitlab.adhami3310.Impression` |
 | Inkscape | on the cream plate | `org.inkscape.Inkscape` |
 | Iotas | its orange notebook is the squircle, pages below | `org.gnome.World.Iotas` |
 | Junction | on a dark plate | `re.sonny.Junction` |
@@ -148,7 +149,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Sessions | flat dial seen from the top, on white | `com.pojtinger.felicitas.Sessions` |
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |
 | Share Preview | its link card fills the squircle | `com.rafaelmardojai.SharePreview` |
-| Shortwave | on a white plate | `de.haeckerfelix.Shortwave` |
+| Shortwave | on a dark plate | `de.haeckerfelix.Shortwave` |
 | Shotwell | squircle drawing from Yaru | `org.gnome.Shotwell` |
 | Signal | its colour fills the squircle | `org.signal.Signal` |
 | Software Updater | on a light grey plate | `system-software-update` |

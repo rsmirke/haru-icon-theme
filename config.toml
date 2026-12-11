@@ -474,13 +474,22 @@ rim_top_alpha = 0.45
 rim_bottom_alpha = 0.18
 icon = "authenticator-no-hidden.svg"  # art/: the app icon without its hidden layers
 
-[overrides."de.haeckerfelix.Shortwave"]  # Shortwave: on a white plate, like MacTahoe (11 Dec 2026)
+[overrides."de.haeckerfelix.Shortwave"]  # Shortwave: on a dark plate (11 Dec 2026)
 style = "logo"
-plate_top = "#FFFFFF"
-plate_bottom = "#F0F0F0"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
 
 [overrides."com.cassidyjames.clairvoyant"]  # Clairvoyant: on a white plate (11 Dec 2026)
 style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 icon = "clairvoyant-no-hidden.svg"  # art/: the app icon without its hidden layer
+
+[overrides."io.gitlab.adhami3310.Impression"]  # Impression: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
