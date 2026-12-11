@@ -62,6 +62,8 @@ ICONS = {
     "org.gnome.design.Lorem": dict(tile=(12, 12, 116, 116), fill={0}, drop={1, 4, 6, 8}, scale=0.8),
     # Collision: its yellow block fills the squircle on a top-lit yellow
     "dev.geopjr.Collision": dict(tile=(8, 28, 120, 100), drop={0, 1}, plate=("#F8E45C", "#F5C211"), scale=0.85),
+    # Tangram: the pieces and their dark lines are stretched so the puzzle fills the squircle
+    "re.sonny.Tangram": dict(tile=(12, 12, 116, 116), stretch={1, 2, 3, 4, 5, 6, 7, 8}, drop={0, 9}),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.

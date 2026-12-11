@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 117 icons**
+**Validated: 118 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -117,6 +117,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Sudoku | fills the squircle | `io.github.sepehr_rs.Sudoku` |
 | Sudoku | fills the squircle | `org.gnome.Sudoku` |
 | Sysprof | its dial fills the squircle | `org.gnome.Sysprof` |
+| Tangram | its pieces fill the squircle | `re.sonny.Tangram` |
 | Terminal | squircle drawing from Yaru | `org.gnome.Ptyxis` |
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |
 | Transmission | squircle drawing from Yaru | `com.transmissionbt.Transmission` |
