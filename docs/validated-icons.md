@@ -41,7 +41,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Chess | on a wooden chessboard plate | `org.gnome.Chess` |
 | Chess Clock | its two wood halves fill the squircle, lit from the top | `eu.fortysixandtwo.chessclock` |
 | Citations | on a dark plate | `org.gnome.World.Citations` |
-| Clairvoyant | on a white plate | `com.cassidyjames.clairvoyant` |
+| Clairvoyant | on a dark plate | `com.cassidyjames.clairvoyant` |
 | Claude | fills the squircle | `claude-desktop` |
 | Clocks | its face fills the squircle | `org.gnome.clocks` |
 | Collision | its yellow block fills the squircle | `dev.geopjr.Collision` |
