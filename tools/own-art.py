@@ -102,6 +102,17 @@ ICONS = {
     # Workbench: the wooden board is the squircle, lit from the top; tools centred
     "re.sonny.Workbench": dict(tile=(8, 28, 120, 112), drop={0, 1}, plate=("#A27A55", "#865E3C"), scale=0.75,
                                offset=(1, 7.333)),
+    # Warp: the swirl fills the squircle
+    "app.drey.Warp": dict(tile=(4, 4, 124, 124), fill={0}, scale=1.0),
+    # Switcheroo: the colourful picture is the squircle, card stack dropped
+    "io.gitlab.adhami3310.Converter": dict(tile=(20, 20, 108, 108), drop={0, 1, 2, 3, 4, 5, 6}, stretch={7, 8, 9},
+                                           scale=0.9),
+    # Errands: the yellow note is the squircle, stacked pages dropped
+    "io.github.mrvladus.List": dict(tile=(20, 12, 108, 116), fill={5}, drop={0, 1, 2, 3, 4}, stretch={6}, scale=0.85,
+                                    offset=(1.47, 1.47)),
+    # Fragments: art/de.haeckerfelix.Fragments.svg is hand-made, not listed here: every element of the
+    # app icon is wrapped in rotate(45 64 64) first, then composed with tile=(21, 21, 107, 107) and all
+    # elements stretched, so the diamond becomes an upright mosaic. Re-running would need that rotation.
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.

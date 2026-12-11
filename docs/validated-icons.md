@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 136 icons**
+**Validated: 141 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -54,6 +54,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Eclipse | MacTahoe's drawing of its logo, on a white plate | `haru-eclipse_eclipse` |
 | Elastic | its blueprint is the squircle | `app.drey.Elastic` |
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
+| Errands | its yellow note is the squircle | `io.github.mrvladus.List` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
 | File Shredder | the dark bin is the squircle | `com.github.ADBeveridge.Raider` |
@@ -63,6 +64,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Flatseal | on a black plate | `com.github.tchx84.Flatseal` |
 | Foliate | on a plate in its own colour | `com.github.johnfactotum.Foliate` |
 | Fonts | fills the squircle | `org.gnome.font-viewer` |
+| Fragments | its diamond turned upright as a mosaic | `de.haeckerfelix.Fragments` |
 | Fretboard | its wooden neck fills the squircle | `dev.bragefuglseth.Fretboard` |
 | Gear Lever | on a white plate | `it.mijorus.gearlever` |
 | GitHub Desktop | fills the squircle | `io.github.shiftey.Desktop` |
@@ -108,6 +110,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Obsidian | fills the squircle | `haru-obsidian_obsidian` |
 | Passwords and Keys | its ring fills the squircle | `org.gnome.seahorse.Application` |
 | Podcasts | its red cassette is the squircle | `org.gnome.Podcasts` |
+| Polari | Yaru's messaging icon in Polari's green | `org.gnome.Polari` |
 | Proton Calendar | fills the squircle | `haru-io.github.zaedus.spider.lojouofrzn` |
 | Proton Drive | fills the squircle | `haru-io.github.zaedus.spider.nwevjqyllu` |
 | Proton Mail | fills the squircle | `haru-proton-mail_proton-mail` |
@@ -130,6 +133,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Steam | its round shape fills the squircle | `com.valvesoftware.Steam` |
 | Sudoku | Yaru's Sudoku drawing, like GNOME Sudoku | `io.github.sepehr_rs.Sudoku` |
 | Sudoku | fills the squircle | `org.gnome.Sudoku` |
+| Switcheroo | its colourful picture is the squircle | `io.gitlab.adhami3310.Converter` |
 | Sysprof | its dial fills the squircle | `org.gnome.Sysprof` |
 | Tally | its red counter is the squircle | `ca.vlacroix.Tally` |
 | Tangram | its pieces fill the squircle | `re.sonny.Tangram` |
@@ -143,6 +147,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Videos | squircle drawing from Yaru | `org.gnome.Totem` |
 | Vim | on the cream plate | `gvim` |
 | Visual Studio Code | on a black plate | `haru-code_code` |
+| Warp | the swirl fills the squircle | `app.drey.Warp` |
 | Weather | fills the squircle | `org.gnome.Weather` |
 | Web | on the cream plate | `org.gnome.Epiphany` |
 | Webfont Bundler | its gift box is the squircle | `com.rafaelmardojai.WebfontKitGenerator` |

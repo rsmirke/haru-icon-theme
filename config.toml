@@ -114,6 +114,10 @@ terminal_bottom = "#3A1A38"
 "app.drey.Elastic" = "art"                   # Elastic: the blueprint is the squircle
 "re.sonny.Commit" = "art"                    # Commit: the white tile is the squircle
 "re.sonny.Workbench" = "art"                 # Workbench: the wooden board is the squircle
+"app.drey.Warp" = "art"                      # Warp: the swirl fills the squircle
+"de.haeckerfelix.Fragments" = "art"          # Fragments: the diamond turned upright as a mosaic
+"io.github.mrvladus.List" = "art"            # Errands: the yellow note is the squircle
+"io.gitlab.adhami3310.Converter" = "art"     # Switcheroo: the colourful picture is the squircle
 "com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
@@ -375,3 +379,7 @@ plate_bottom = "#1A1A1C"
 style = "logo"
 plate_top = "#3D3846"
 plate_bottom = "#241F31"
+
+[overrides."org.gnome.Polari"]  # Polari: Yaru's messaging icon in Polari's green (art/, CC BY-SA 4.0) (11 Dec 2026)
+style = "filled"
+icon = "messaging-polari-green.png"

@@ -34,3 +34,6 @@ The `org.libreoffice.LibreOffice.*.svg` drawings are made with
 `tools/libreoffice-art.py` from Yaru's LibreOffice icons: the coloured page
 fills the squircle with a folded corner, and the start centre's page is a
 smaller squircle inside its grey.
+
+`messaging-polari-green.png` is Yaru's `messaging-app` icon (CC BY-SA 4.0) with its
+orange recoloured to Polari's green. It stays under CC BY-SA 4.0.
