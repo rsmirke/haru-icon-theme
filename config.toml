@@ -311,10 +311,10 @@ rim_bottom_alpha = 0.18
 
 # Round 7 (14 Nov 2026): plates from each icon's own colours
 
-[overrides."haru-desktop-security-center_desktop-security-center"]  # Security Center: light red from its shield
+[overrides."haru-desktop-security-center_desktop-security-center"]  # Security Center: white plate (11 Dec 2026)
 style = "logo"
-plate_top = "#FBE6DF"
-plate_bottom = "#F4CCBE"
+plate_top = "#FFFFFF"
+plate_bottom = "#F0F0F0"
 
 [overrides."org.gnome.Decibels"]  # Audio Player: its own red-to-purple gradient
 style = "logo"

@@ -97,7 +97,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Rappel | on a dark grey plate | `io.github.rsmirke.Rappel` |
 | Resources | on a plate in its own colour | `org.gnome.Resources` |
 | Rhythmbox | squircle drawing from Yaru | `org.gnome.Rhythmbox3` |
-| Security Center | on a plate in its own colour | `haru-desktop-security-center_desktop-security-center` |
+| Security Center | on a white plate | `haru-desktop-security-center_desktop-security-center` |
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |
 | Shotwell | squircle drawing from Yaru | `org.gnome.Shotwell` |
 | Signal | its colour fills the squircle | `org.signal.Signal` |
