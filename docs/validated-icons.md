@@ -26,7 +26,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Bazaar | squircle drawing from the app's own icon | `io.github.kolunmi.Bazaar` |
 | Biblioteca | the page fills the squircle, orange spine down the left | `app.drey.Biblioteca` |
 | Binary | its dark green screen fills the squircle | `io.github.fizzyizzy05.binary` |
-| Blanket | on a light blue plate | `com.rafaelmardojai.Blanket` |
+| Blanket | on a white plate | `com.rafaelmardojai.Blanket` |
 | Bottles | on the cream plate | `com.usebottles.bottles` |
 | Boxes | on a dark grey plate | `org.gnome.Boxes` |
 | Builder | squircle drawing from Yaru | `org.gnome.Builder` |

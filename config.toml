@@ -338,7 +338,7 @@ style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 
-[overrides."com.rafaelmardojai.Blanket"]  # Blanket: on a light blue plate (11 Dec 2026)
+[overrides."com.rafaelmardojai.Blanket"]  # Blanket: on a white plate (11 Dec 2026)
 style = "logo"
-plate_top = "#E8F1FC"
-plate_bottom = "#C9DDF6"
+plate_top = "#FFFFFF"
+plate_bottom = "#F0F0F0"
