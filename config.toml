@@ -98,6 +98,7 @@ terminal_bottom = "#3A1A38"
 "io.github.revisto.drum-machine" = "art"     # Drum Machine: the purple pad fills the squircle
 "be.alexandervanhee.gradia" = "art"          # Gradia: its green-to-blue gradient fills the squircle
 "org.gnome.design.Lorem" = "art"             # Lorem: the page fills the squircle, red corners inside
+"dev.geopjr.Collision" = "art"               # Collision: its yellow block fills the squircle, lit from the top
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
 "org.gnome.font-viewer" = "filled"           # Fonts

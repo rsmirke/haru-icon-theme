@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 116 icons**
+**Validated: 117 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -37,6 +37,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Chess | on a wooden chessboard plate | `org.gnome.Chess` |
 | Claude | fills the squircle | `claude-desktop` |
 | Clocks | its face fills the squircle | `org.gnome.clocks` |
+| Collision | its yellow block fills the squircle | `dev.geopjr.Collision` |
 | Contacts | squircle drawing from Yaru | `org.gnome.Contacts` |
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
 | Decoder | its white card fills the squircle | `com.belmoussaoui.Decoder` |
