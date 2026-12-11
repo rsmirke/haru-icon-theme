@@ -47,6 +47,12 @@ ICONS = {
                                      scale=0.86, offset=(0, 6),
                                      inner=dict(box=(21.5, 18, 106.5, 106.5), items={4, 5, 6, 7, 8, 9, 10, 11, 12},
                                                 behind={8, 9, 10, 11, 12}, fill="#986a44")),
+    # Binary: the dark green screen fills the squircle (light green frame dropped); digits centred
+    "io.github.fizzyizzy05.binary": dict(tile=(16, 12, 112, 108), fill={2}, drop={0, 1}, scale=0.9, offset=(0.8, -2.2)),
+    # Amberol: white disc on a blue gradient (body and rings dropped), centred. NOTE: art/io.bassi.Amberol.svg
+    # then has the white group's faint 20 % highlight arc removed by hand; regenerating brings it back.
+    "io.bassi.Amberol": dict(tile=(8, 4, 120, 124), drop={0, 1, 2}, plate=("#62A0EA", "#1A5FB4"), scale=0.95,
+                             offset=(0.3, 4.5)),
     # the diamond's green-to-blue field fills the squircle; the white facets unchanged
     "org.gnome.Adwaita1.Demo": dict(tile=(9, 8, 119, 119), fill={0}, drop={4}, scale=0.95),
     "org.gnome.design.AppIconPreview": dict(tile=(8, 28, 120, 112), stretch={1, 2, 3, 5, 6}, drop={0, 4},

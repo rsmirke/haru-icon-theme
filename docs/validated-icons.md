@@ -1,6 +1,6 @@
 # Validated icons
 
-Icons approved so far (19 November 2026). Every icon installed is validated and
+Icons approved so far (11 December 2026). Every icon installed is validated and
 frozen: its look is pinned in `config.toml`, so later changes to the automatic
 rules cannot change it.
 
@@ -9,13 +9,14 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 108 icons**
+**Validated: 111 icons**
 
 | App | Look | Icon name |
 |---|---|---|
 | Advanced Network Configuration | its globe fills the squircle | `preferences-system-network` |
 | Adwaita Demo | squircle drawing from the app's own icon | `org.gnome.Adwaita1.Demo` |
 | AisleRiot Solitaire | on a card-table green plate | `org.gnome.Aisleriot` |
+| Amberol | white disc on a blue gradient | `io.bassi.Amberol` |
 | Anki | squircle drawing from the app's own icon (built on this laptop only) | `net.ankiweb.Anki` |
 | Apostrophe | squircle drawing from the app's own icon | `org.gnome.gitlab.somas.Apostrophe` |
 | App Center | squircle drawing from Yaru | `haru-snap-store_snap-store` |
@@ -23,6 +24,8 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Audio Player | on a plate in its own colour | `org.gnome.Decibels` |
 | Backups | squircle drawing from Yaru | `org.gnome.DejaDup` |
 | Bazaar | squircle drawing from the app's own icon | `io.github.kolunmi.Bazaar` |
+| Binary | its dark green screen fills the squircle | `io.github.fizzyizzy05.binary` |
+| Blanket | on a light blue plate | `com.rafaelmardojai.Blanket` |
 | Bottles | on the cream plate | `com.usebottles.bottles` |
 | Boxes | on a dark grey plate | `org.gnome.Boxes` |
 | Builder | squircle drawing from Yaru | `org.gnome.Builder` |

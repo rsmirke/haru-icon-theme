@@ -90,6 +90,9 @@ terminal_bottom = "#3A1A38"
 "com.transmissionbt.Transmission" = "art"    # Yaru's Transmission drawing
 # Final as they are (17 Nov 2026): pinned so they keep this look
 "org.gnome.Nautilus" = "art"                 # Files: Suru-style white folder on a top-lit warm grey (11 Dec 2026)
+# GNOME Circle (11 Dec 2026)
+"io.bassi.Amberol" = "art"                   # Amberol: white disc on a blue gradient
+"io.github.fizzyizzy05.binary" = "art"       # Binary: its dark green screen fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
 "org.gnome.font-viewer" = "filled"           # Fonts
@@ -327,3 +330,8 @@ filled_edge = 0
 style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
+
+[overrides."com.rafaelmardojai.Blanket"]  # Blanket: on a light blue plate (11 Dec 2026)
+style = "logo"
+plate_top = "#E8F1FC"
+plate_bottom = "#C9DDF6"
