@@ -109,7 +109,6 @@ terminal_bottom = "#3A1A38"
 "com.google.Chrome" = "logo"                             # Google Chrome
 "com.usebottles.bottles" = "logo"                        # Bottles
 "gvim" = "logo"                                          # Vim
-"haru-firefox_firefox" = "logo"                          # Firefox
 "haru-firmware-updater_firmware-updater" = "filled"      # Firmware Updater
 "haru-io.github.zaedus.spider.lojouofrzn" = "filled"     # Proton Calendar (web app)
 "haru-io.github.zaedus.spider.nwevjqyllu" = "filled"     # Proton Drive (web app)
@@ -323,3 +322,10 @@ checker_size = 4
 [overrides."org.gnome.Characters"]  # Characters (final, 17 Nov 2026): its Arabic letter touches the tile edge, so keep the edge as drawn
 style = "filled"
 filled_edge = 0
+
+[overrides."haru-firefox_firefox"]  # Firefox: the dark grey of its own dark theme (11 Dec 2026)
+style = "logo"
+plate_top = "#2B2A33"
+plate_bottom = "#15141A"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
