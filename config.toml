@@ -323,9 +323,7 @@ checker_size = 4
 style = "filled"
 filled_edge = 0
 
-[overrides."haru-firefox_firefox"]  # Firefox: the dark grey of its own dark theme (11 Dec 2026)
+[overrides."haru-firefox_firefox"]  # Firefox: white plate (11 Dec 2026)
 style = "logo"
-plate_top = "#2B2A33"
-plate_bottom = "#15141A"
-rim_top_alpha = 0.45
-rim_bottom_alpha = 0.18
+plate_top = "#FFFFFF"
+plate_bottom = "#F0F0F0"
