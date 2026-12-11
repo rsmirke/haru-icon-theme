@@ -110,14 +110,21 @@ ICONS = {
     # Fragments: art/de.haeckerfelix.Fragments.svg is hand-made, not listed here: every element of the
     # app icon is wrapped in rotate(45 64 64) first, then composed with tile=(21, 21, 107, 107) and all
     # elements stretched, so the diamond becomes an upright mosaic. Re-running would need that rotation.
-    # Eyedropper: the grey palette is the squircle
-    "com.github.finefindus.eyedropper": dict(tile=(16, 28, 120, 108), fill={1}, drop={0}, scale=0.72,
-                                             offset=(0.347, 2.083)),
+    # Eyedropper: the grey palette is the squircle, lit from the top
+    "com.github.finefindus.eyedropper": dict(tile=(16, 28, 120, 108), drop={0, 1}, plate=("#6A6870", "#45434B"),
+                                             scale=0.72, offset=(0.347, 2.083)),
+    # Concessio: the green badge is the squircle, the cards behind it dropped, strap kept
+    "io.github.ronniedroid.concessio": dict(tile=(24.7, 10.4, 104.9, 120), drop=set(range(14)),
+                                            plate=("#57E389", "#33D17A"), scale=0.85, offset=(0, 3.82)),
     # Hand-made, not listed here (re-running own-art would not reproduce them):
     #   io.github.mrvladus.List (Errands): Yaru To Do's layout redrawn in Errands' yellow and purple.
     #   org.gnome.World.PikaBackup: purple plate, the stack's layers as bands along the bottom, clock centred.
     #   org.gnome.design.Emblem: the four circles as four quarters, symbols at 0.85 in each quarter.
     #   xyz.safeworlds.hiit (Exercise Timer): flat top view, dial sectors and ticks on a grey plate.
+    #   com.rafaelmardojai.Blanket: vector redraw of the embedded picture, the checked blanket filling the
+    #     squircle with its dark blue roll on the left.
+    #   eu.fortysixandtwo.chessclock (Chess Clock): composed with tile=(4, 36, 124, 108), stretch={4, 5},
+    #     drop={0, 1, 2, 3}, scale 0.95, then the two wood fills swapped for top-lit gradients by hand.
     #   se.sjoerd.Graphs: rings, punch holes and fold removed from the app icon, then composed with
     #     tile=(16, 28, 120, 96), white plate, scale 0.9, offset (-1.667, -2.778).
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg

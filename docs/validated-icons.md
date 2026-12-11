@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 146 icons**
+**Validated: 151 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -26,7 +26,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Bazaar | squircle drawing from the app's own icon | `io.github.kolunmi.Bazaar` |
 | Biblioteca | the page fills the squircle, orange spine down the left | `app.drey.Biblioteca` |
 | Binary | its dark green screen fills the squircle | `io.github.fizzyizzy05.binary` |
-| Blanket | on a white plate | `com.rafaelmardojai.Blanket` |
+| Blanket | its checked blanket fills the squircle, dark blue roll on the left | `com.rafaelmardojai.Blanket` |
 | Boatswain | its dark deck fills the squircle | `com.feaneron.Boatswain` |
 | Bottles | on the cream plate | `com.usebottles.bottles` |
 | Boxes | on a dark grey plate | `org.gnome.Boxes` |
@@ -36,10 +36,13 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Camera | on a white plate with a fold and a red dot | `org.gnome.Snapshot` |
 | Characters | fills the squircle | `org.gnome.Characters` |
 | Chess | on a wooden chessboard plate | `org.gnome.Chess` |
+| Chess Clock | its two wood halves fill the squircle, lit from the top | `eu.fortysixandtwo.chessclock` |
+| Citations | on a dark plate | `org.gnome.World.Citations` |
 | Claude | fills the squircle | `claude-desktop` |
 | Clocks | its face fills the squircle | `org.gnome.clocks` |
 | Collision | its yellow block fills the squircle | `dev.geopjr.Collision` |
 | Commit | its white tile is the squircle | `re.sonny.Commit` |
+| Concessio | its green badge is the squircle | `io.github.ronniedroid.concessio` |
 | Contacts | squircle drawing from Yaru | `org.gnome.Contacts` |
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
 | Decoder | its white card fills the squircle | `com.belmoussaoui.Decoder` |
@@ -59,7 +62,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Exercise Timer | flat dial seen from the top | `xyz.safeworlds.hiit` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
-| Eyedropper | its grey palette is the squircle | `com.github.finefindus.eyedropper` |
+| Eyedropper | its grey palette is the squircle, lit from the top | `com.github.finefindus.eyedropper` |
 | File Shredder | the dark bin is the squircle | `com.github.ADBeveridge.Raider` |
 | Files | Yaru's folder as Suru's white folder, on Suru's warm grey | `org.gnome.Nautilus` |
 | Firefox | on a white plate | `haru-firefox_firefox` |
@@ -67,6 +70,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Flatseal | on a black plate | `com.github.tchx84.Flatseal` |
 | Foliate | on a plate in its own colour | `com.github.johnfactotum.Foliate` |
 | Fonts | fills the squircle | `org.gnome.font-viewer` |
+| Forge Sparks | on a dark plate | `com.mardojai.ForgeSparks` |
 | Fragments | its diamond turned upright as a mosaic | `de.haeckerfelix.Fragments` |
 | Fretboard | its wooden neck fills the squircle | `dev.bragefuglseth.Fretboard` |
 | Gear Lever | on a white plate | `it.mijorus.gearlever` |
@@ -108,6 +112,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Mousam | fills the squircle | `io.github.amit9838.mousam` |
 | Mudita Center | fills the squircle | `haru-mudita_center` |
 | Music | fills the squircle | `org.gnome.Music` |
+| NewsFlash | on an orange plate | `io.gitlab.news_flash.NewsFlash` |
 | NVIDIA X Server Settings | squircle drawing from Yaru | `nvidia-settings` |
 | Obfuscate | its blue card fills the squircle | `com.belmoussaoui.Obfuscate` |
 | OBS Studio | its round shape fills the squircle | `haru-obs-studio_obs-studio` |

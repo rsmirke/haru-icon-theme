@@ -118,11 +118,14 @@ terminal_bottom = "#3A1A38"
 "de.haeckerfelix.Fragments" = "art"          # Fragments: the diamond turned upright as a mosaic
 "io.github.mrvladus.List" = "art"            # Errands: Yaru's To Do layout in Errands' yellow
 "io.gitlab.adhami3310.Converter" = "art"     # Switcheroo: the colourful picture is the squircle
-"com.github.finefindus.eyedropper" = "art"   # Eyedropper: the grey palette is the squircle
+"com.github.finefindus.eyedropper" = "art"   # Eyedropper: the grey palette is the squircle, lit from the top
 "org.gnome.World.PikaBackup" = "art"         # Pika Backup: purple disc with the stack as bands
 "org.gnome.design.Emblem" = "art"            # Emblem: the four circles become four quarters
 "xyz.safeworlds.hiit" = "art"                # Exercise Timer: flat dial seen from the top
 "se.sjoerd.Graphs" = "art"                   # Graphs: the notebook's first page is the squircle
+"com.rafaelmardojai.Blanket" = "art"         # Blanket: the checked blanket fills the squircle
+"io.github.ronniedroid.concessio" = "art"    # Concessio: the green badge is the squircle
+"eu.fortysixandtwo.chessclock" = "art"       # Chess Clock: the two wood halves fill the squircle
 "com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
@@ -361,11 +364,6 @@ style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 
-[overrides."com.rafaelmardojai.Blanket"]  # Blanket: on a white plate (11 Dec 2026)
-style = "logo"
-plate_top = "#FFFFFF"
-plate_bottom = "#F0F0F0"
-
 [overrides."no.bragefuglseth.Keypunch"]  # Keypunch: on a dark purple-grey plate (11 Dec 2026)
 style = "logo"
 plate_top = "#3D3846"
@@ -388,3 +386,22 @@ plate_bottom = "#241F31"
 [overrides."org.gnome.Polari"]  # Polari: Yaru's messaging icon in Polari's green (art/, CC BY-SA 4.0) (11 Dec 2026)
 style = "filled"
 icon = "messaging-polari-green.png"
+
+[overrides."com.mardojai.ForgeSparks"]  # Forge Sparks: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."org.gnome.World.Citations"]  # Citations: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."io.gitlab.news_flash.NewsFlash"]  # NewsFlash: on an orange plate (11 Dec 2026)
+style = "logo"
+plate_top = "#FFA348"
+plate_bottom = "#FF7800"
