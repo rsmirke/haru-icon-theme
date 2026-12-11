@@ -37,3 +37,6 @@ smaller squircle inside its grey.
 
 `messaging-polari-green.png` is Yaru's `messaging-app` icon (CC BY-SA 4.0) with its
 orange recoloured to Polari's green. It stays under CC BY-SA 4.0.
+
+`io.github.mrvladus.List.svg` (Errands) redraws the layout of Yaru's `org.gnome.Todo` icon
+(CC BY-SA 4.0) in Errands' yellow and purple. It stays under CC BY-SA 4.0.

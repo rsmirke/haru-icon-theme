@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 141 icons**
+**Validated: 146 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -54,9 +54,12 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Eclipse | MacTahoe's drawing of its logo, on a white plate | `haru-eclipse_eclipse` |
 | Elastic | its blueprint is the squircle | `app.drey.Elastic` |
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
-| Errands | its yellow note is the squircle | `io.github.mrvladus.List` |
+| Emblem | its four circles become four quarters | `org.gnome.design.Emblem` |
+| Errands | Yaru's To Do layout in Errands' yellow | `io.github.mrvladus.List` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
+| Exercise Timer | flat dial seen from the top | `xyz.safeworlds.hiit` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
+| Eyedropper | its grey palette is the squircle | `com.github.finefindus.eyedropper` |
 | File Shredder | the dark bin is the squircle | `com.github.ADBeveridge.Raider` |
 | Files | Yaru's folder as Suru's white folder, on Suru's warm grey | `org.gnome.Nautilus` |
 | Firefox | on a white plate | `haru-firefox_firefox` |
@@ -71,6 +74,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | GNU Image Manipulation Program | on the cream plate | `org.gimp.GIMP` |
 | Google Chrome | on the cream plate | `com.google.Chrome` |
 | Gradia | its gradient fills the squircle | `be.alexandervanhee.gradia` |
+| Graphs | the notebook's first page is the squircle | `se.sjoerd.Graphs` |
 | Help | squircle drawing from Yaru | `org.gnome.Yelp` |
 | Identity | its white window fills the squircle | `org.gnome.gitlab.YaLTeR.Identity` |
 | Image Viewer | squircle drawing from Yaru | `org.gnome.Loupe` |
@@ -109,6 +113,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | OBS Studio | its round shape fills the squircle | `haru-obs-studio_obs-studio` |
 | Obsidian | fills the squircle | `haru-obsidian_obsidian` |
 | Passwords and Keys | its ring fills the squircle | `org.gnome.seahorse.Application` |
+| Pika Backup | purple disc with its stack as bands | `org.gnome.World.PikaBackup` |
 | Podcasts | its red cassette is the squircle | `org.gnome.Podcasts` |
 | Polari | Yaru's messaging icon in Polari's green | `org.gnome.Polari` |
 | Proton Calendar | fills the squircle | `haru-io.github.zaedus.spider.lojouofrzn` |
