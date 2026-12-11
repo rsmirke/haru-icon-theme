@@ -91,6 +91,14 @@ ICONS = {
     "org.gnome.World.Secrets": dict(tile=(12, 12, 116, 108), fill={1}, drop={0}, scale=0.85, offset=(0.294, 0.294)),
     # Podcasts: the red cassette is the squircle, its tape guard on the bottom edge
     "org.gnome.Podcasts": dict(tile=(8, 28, 120, 116), fill={1}, drop={0}, stretch={2, 3}, scale=0.95),
+    # Webfont Bundler: the gift box is the squircle. NOTE: art/com.rafaelmardojai.WebfontKitGenerator.svg then has a
+    # lid rect and a ribbon rect added by hand so both reach the squircle's top; regenerating loses them.
+    "com.rafaelmardojai.WebfontKitGenerator": dict(tile=(20, 4, 108, 124), fill={0}, stretch={1, 2, 4, 5}, scale=0.85),
+    # Elastic: the blueprint is the squircle; folded corner and page edges dropped, spring centred
+    "app.drey.Elastic": dict(tile=(8, 28, 120, 112), fill={1}, drop={0, 2, 18, 19, 20, 21, 22}, scale=0.8,
+                             offset=(0.3125, 2.8125)),
+    # Commit: the white tile is the squircle, branch and pencil centred
+    "re.sonny.Commit": dict(tile=(8, 8, 120, 120), fill={0}, drop={7}, scale=0.85, offset=(-17.65, -4.12)),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.

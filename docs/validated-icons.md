@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 130 icons**
+**Validated: 133 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -39,6 +39,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Claude | fills the squircle | `claude-desktop` |
 | Clocks | its face fills the squircle | `org.gnome.clocks` |
 | Collision | its yellow block fills the squircle | `dev.geopjr.Collision` |
+| Commit | its white tile is the squircle | `re.sonny.Commit` |
 | Contacts | squircle drawing from Yaru | `org.gnome.Contacts` |
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
 | Decoder | its white card fills the squircle | `com.belmoussaoui.Decoder` |
@@ -51,6 +52,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Drum Machine | its purple pad fills the squircle | `io.github.revisto.drum-machine` |
 | Ear Tag | on a white plate | `app.drey.EarTag` |
 | Eclipse | MacTahoe's drawing of its logo, on a white plate | `haru-eclipse_eclipse` |
+| Elastic | its blueprint is the squircle | `app.drey.Elastic` |
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
@@ -141,5 +143,6 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Visual Studio Code | on a black plate | `haru-code_code` |
 | Weather | fills the squircle | `org.gnome.Weather` |
 | Web | on the cream plate | `org.gnome.Epiphany` |
+| Webfont Bundler | its gift box is the squircle | `com.rafaelmardojai.WebfontKitGenerator` |
 | Zen Browser | fills the squircle | `app.zen_browser.zen` |
 | Zoom | its round shape fills the squircle | `us.zoom.Zoom` |
