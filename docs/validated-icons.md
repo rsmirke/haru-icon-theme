@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 112 icons**
+**Validated: 114 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -39,12 +39,14 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Clocks | its face fills the squircle | `org.gnome.clocks` |
 | Contacts | squircle drawing from Yaru | `org.gnome.Contacts` |
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
+| Decoder | its white card fills the squircle | `com.belmoussaoui.Decoder` |
 | Dialect | on a white plate | `app.drey.Dialect` |
 | Discord | its round shape fills the squircle | `haru-discord_discord` |
 | Disk Usage Analyzer | its pie fills the squircle | `org.gnome.baobab` |
 | Disks | Yaru's drive drawing fills the squircle | `org.gnome.DiskUtility` |
 | Document Scanner | squircle drawing from Yaru | `org.gnome.SimpleScan` |
 | Document Viewer | squircle drawing from Yaru | `org.gnome.Papers` |
+| Drum Machine | its purple pad fills the squircle | `io.github.revisto.drum-machine` |
 | Ear Tag | on a white plate | `app.drey.EarTag` |
 | Eclipse | MacTahoe's drawing of its logo, on a white plate | `haru-eclipse_eclipse` |
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |

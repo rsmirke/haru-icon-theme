@@ -49,6 +49,10 @@ ICONS = {
                                                 behind={8, 9, 10, 11, 12}, fill="#986a44")),
     # Binary: the dark green screen fills the squircle (light green frame dropped); digits centred
     "io.github.fizzyizzy05.binary": dict(tile=(16, 12, 112, 108), fill={2}, drop={0, 1}, scale=0.9, offset=(0.8, -2.2)),
+    # Decoder: the white card fills the squircle, so the code is no longer clipped
+    "com.belmoussaoui.Decoder": dict(tile=(12, 12, 116, 116), fill={1}, drop={0}, stretch={13, 14, 15}, scale=0.85),
+    # Drum Machine: the purple pad fills the squircle
+    "io.github.revisto.drum-machine": dict(tile=(12, 12, 116, 112), fill={1}, drop={0}, scale=0.9),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height; regenerating undoes it.
     "app.drey.Biblioteca": dict(tile=(12, 12, 116, 124), drop={0, 2, 5, 6, 7, 8, 9, 10}, stretch={1},
