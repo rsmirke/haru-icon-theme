@@ -4,7 +4,7 @@ from pathlib import Path
 spec = importlib.util.spec_from_file_location("haru", Path(__file__).resolve().parents[2] / "haru.py")
 h = importlib.util.module_from_spec(spec); spec.loader.exec_module(h)
 cfg = h.load_config()
-look = h.IconLookup("Yaru-blue")
+look = h.IconLookup("Yaru")   # Ubuntu's default orange accent
 ART = Path(__file__).resolve().parents[2] / "art"
 
 def opts_for(key):
