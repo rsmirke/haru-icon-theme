@@ -53,6 +53,11 @@ ICONS = {
     "com.belmoussaoui.Decoder": dict(tile=(12, 12, 116, 116), fill={1}, drop={0}, stretch={13, 14, 15}, scale=0.85),
     # Drum Machine: the purple pad fills the squircle
     "io.github.revisto.drum-machine": dict(tile=(12, 12, 116, 112), fill={1}, drop={0}, scale=0.9),
+    # Gradia: the gradient fills the squircle, corner marks centred. NOTE: art/be.alexandervanhee.gradia.svg then has
+    # the white card moved up 2.75 by hand so it is centred too; regenerating undoes it.
+    "be.alexandervanhee.gradia": dict(tile=(12, 12, 116, 116), fill={1}, drop={0}, scale=0.9, offset=(0.3, 3.05)),
+    # Lorem: the page fills the squircle, its red corners (without their dark sides) fully inside
+    "org.gnome.design.Lorem": dict(tile=(12, 12, 116, 116), fill={0}, drop={1, 4, 6, 8}, scale=0.8),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height; regenerating undoes it.
     "app.drey.Biblioteca": dict(tile=(12, 12, 116, 124), drop={0, 2, 5, 6, 7, 8, 9, 10}, stretch={1},

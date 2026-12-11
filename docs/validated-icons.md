@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 114 icons**
+**Validated: 116 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -62,6 +62,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | GitHub Desktop | fills the squircle | `io.github.shiftey.Desktop` |
 | GNU Image Manipulation Program | on the cream plate | `org.gimp.GIMP` |
 | Google Chrome | on the cream plate | `com.google.Chrome` |
+| Gradia | its gradient fills the squircle | `be.alexandervanhee.gradia` |
 | Help | squircle drawing from Yaru | `org.gnome.Yelp` |
 | Image Viewer | squircle drawing from Yaru | `org.gnome.Loupe` |
 | ImageMagick (color depth=q16) | squircle drawing from the app's own icon | `display-im7.q16` |
@@ -82,6 +83,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | LibreOffice Writer | squircle drawing from Yaru | `org.libreoffice.LibreOffice.writer` |
 | LibreOffice Writer (.deb) | squircle drawing from Yaru | `libreoffice-writer` |
 | Logs | squircle drawing from Yaru | `org.gnome.Logs` |
+| Lorem | its page fills the squircle | `org.gnome.design.Lorem` |
 | Mahjongg | squircle drawing from Yaru | `org.gnome.Mahjongg` |
 | Maps | squircle drawing from Yaru | `org.gnome.Maps` |
 | Metadata Cleaner | squircle drawing from the app's own icon | `io.gitlab.metadatacleaner.metadatacleaner` |
