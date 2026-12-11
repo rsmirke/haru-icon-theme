@@ -1,10 +1,13 @@
 # Haru
 
-**Yaru, in squircles.** An icon theme for Ubuntu and GNOME that keeps the
-Yaru icons you know and gives every application icon the same rounded-square
-shape, in the spirit of macOS.
+**The modernity of Yaru, with the spirit of Suru.** An icon theme for Ubuntu
+and GNOME that gives every application icon the same rounded-square shape. It
+starts from the Yaru icons you know, and where a squircle needs more than Yaru
+alone, it brings its own drawings, some of them inspired by Suru, Ubuntu's
+earlier icon theme (the Files folder on its warm grey plate, the Camera's fold
+and red dot).
 
-![Haru icon theme: Yaru app icons in squircles](docs/showcase.jpg)
+![Haru icon theme: app icons in squircles](docs/showcase.jpg)
 
 ![The same dock with Yaru and with Haru](docs/yaru-vs-haru.jpg)
 
@@ -12,9 +15,11 @@ shape, in the spirit of macOS.
   and your GTK and Shell themes stay exactly as Yaru draws them.
 - **Every app is covered,** including snaps, Flatpaks and AppImages, because
   the icons are built on your own computer from the apps you actually have.
-- **Yaru's own artwork.** Many core apps (Maps, Terminal, Text Editor,
-  Backups…) use Yaru's original drawings, reshaped so they fill the squircle.
-  Other icons sit on a plate chosen to suit them.
+- **Yaru's artwork, and some of our own.** Many core apps (Maps, Terminal,
+  Text Editor, Backups…) use Yaru's original drawings, reshaped so they fill
+  the squircle. Others are Haru's own drawings, built from Yaru's shapes or
+  the apps' icons (Files, Resources, Bazaar…). The rest sit on a plate chosen
+  to suit them.
 - **Follows your accent colour** and light or dark style, and updates by
   itself whenever you install or remove an app.
 - **No sudo, easy to undo.** Everything lives in your home folder.
@@ -61,8 +66,8 @@ change it made and puts back the icon theme you had before.
    snap, Flatpak, AppImage) and finds each icon the way GNOME does, preferring
    the Yaru version.
 2. Each icon becomes one of:
-   - **art:** a finished drawing from `art/`, made from the original Yaru or
-     app artwork so its background fills the squircle;
+   - **art:** a finished drawing from `art/`: Yaru's or the app's own artwork
+     reshaped so it fills the squircle, or one of Haru's own drawings;
    - **filled:** icons that are already a full square tile are clipped to the
      squircle;
    - **disc:** round icons (Steam, Discord, Zoom, OBS…) have their disc
@@ -112,7 +117,8 @@ glance, and `report.txt` lists how each one was made.
 - `tools/make-art.py`: builds drawings from Yaru's original sources.
 - `tools/own-art.py`: the same for apps that are not part of Yaru.
 - `tools/libreoffice-art.py`: the LibreOffice squircles.
-- `tools/showcase/make.py`: redraws the images at the top of this page.
+- `tools/showcase/make.py` and `tools/showcase/preview.py`: redraw the images
+  on this page.
 - `docs/validated-icons.md`: every approved icon and its look.
 
 ## Requests and problems
@@ -127,8 +133,9 @@ See [CHANGELOG.md](CHANGELOG.md).
 ## Credits and licences
 
 Built on the [Yaru](https://github.com/ubuntu/yaru) icon theme by the Ubuntu
-community. The drawings in `art/` are derived from Yaru's artwork and from the
-apps' own icons.
+community, with a nod to [Suru](https://github.com/snwh/suru-icon-theme), its
+predecessor. The drawings in `art/` are derived from Yaru's artwork and from the
+apps' own icons; none of Suru's artwork is copied.
 
 - Artwork: [CC BY-SA 4.0](LICENSE_CCBYSA), like Yaru's icons.
 - Code and scripts: [GPL-3.0](COPYING).

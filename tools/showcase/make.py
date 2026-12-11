@@ -47,7 +47,7 @@ def showcase(out,W=2000,H=1560):
     wa=d.textlength(a,font=t1); wb=d.textlength(b,font=t2); x=(W-wa-wb)/2
     d.text((x,110),a,font=t1,fill=(255,255,255)); d.text((x+wa,110),b,font=t2,fill=(255,255,255))
     sub=ImageFont.truetype(FD+'Ubuntu-L.ttf',40)
-    d.text((W/2,300),'Yaru, in squircles',font=sub,fill=(255,255,255,220),anchor='mm')
+    d.text((W/2,300),'The modernity of Yaru, with the spirit of Suru',font=sub,fill=(255,255,255,220),anchor='mm')
     S=170; G=(W-8*S)/9; y0=400
     for i,k in enumerate(ICONS):
         ic=hicon.haru(k,S+24)   # the plate is 87.5 % of the canvas
