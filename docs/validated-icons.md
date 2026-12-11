@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 162 icons**
+**Validated: 169 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -23,6 +23,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | App Icon Preview | squircle drawing from the app's own icon | `org.gnome.design.AppIconPreview` |
 | Audio Player | on a plate in its own colour | `org.gnome.Decibels` |
 | Audio Sharing | on a dark plate | `de.haeckerfelix.AudioSharing` |
+| Authenticator | the whole lock on a dark plate | `com.belmoussaoui.Authenticator` |
 | Backups | squircle drawing from Yaru | `org.gnome.DejaDup` |
 | Bazaar | squircle drawing from the app's own icon | `io.github.kolunmi.Bazaar` |
 | Biblioteca | the page fills the squircle, orange spine down the left | `app.drey.Biblioteca` |
@@ -40,11 +41,13 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Chess | on a wooden chessboard plate | `org.gnome.Chess` |
 | Chess Clock | its two wood halves fill the squircle, lit from the top | `eu.fortysixandtwo.chessclock` |
 | Citations | on a dark plate | `org.gnome.World.Citations` |
+| Clairvoyant | on a white plate | `com.cassidyjames.clairvoyant` |
 | Claude | fills the squircle | `claude-desktop` |
 | Clocks | its face fills the squircle | `org.gnome.clocks` |
 | Collision | its yellow block fills the squircle | `dev.geopjr.Collision` |
 | Commit | its white tile is the squircle | `re.sonny.Commit` |
 | Concessio | its green badge is the squircle | `io.github.ronniedroid.concessio` |
+| Connections | on a dark plate | `org.gnome.Connections` |
 | Contacts | squircle drawing from Yaru | `org.gnome.Contacts` |
 | Curtail | on a dark plate | `com.github.huluti.Curtail` |
 | dconf Editor | fills the squircle | `ca.desrt.dconf-editor` |
@@ -89,6 +92,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Image Viewer | squircle drawing from Yaru | `org.gnome.Loupe` |
 | ImageMagick (color depth=q16) | squircle drawing from the app's own icon | `display-im7.q16` |
 | Inkscape | on the cream plate | `org.inkscape.Inkscape` |
+| Iotas | its orange notebook is the squircle, pages below | `org.gnome.World.Iotas` |
 | Junction | on a dark plate | `re.sonny.Junction` |
 | Keypunch | on a dark purple-grey plate, at the usual size | `no.bragefuglseth.Keypunch` |
 | Komikku | the comic page fills the squircle, red spine on the right | `info.febvre.Komikku` |
@@ -124,9 +128,10 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Obfuscate | its blue card fills the squircle | `com.belmoussaoui.Obfuscate` |
 | OBS Studio | its round shape fills the squircle | `haru-obs-studio_obs-studio` |
 | Obsidian | fills the squircle | `haru-obsidian_obsidian` |
+| Paper Clip | its page fills the squircle, sheet and clip centred | `io.github.diegoivan.pdf_metadata_editor` |
 | Passwords and Keys | its ring fills the squircle | `org.gnome.seahorse.Application` |
 | Pika Backup | purple disc with its stack as bands | `org.gnome.World.PikaBackup` |
-| Podcasts | its red cassette is the squircle | `org.gnome.Podcasts` |
+| Podcasts | its red cassette is the squircle, lit from the top | `org.gnome.Podcasts` |
 | Polari | Yaru's messaging icon in Polari's green | `org.gnome.Polari` |
 | Proton Calendar | fills the squircle | `haru-io.github.zaedus.spider.lojouofrzn` |
 | Proton Drive | fills the squircle | `haru-io.github.zaedus.spider.nwevjqyllu` |
@@ -143,6 +148,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Sessions | flat dial seen from the top, on white | `com.pojtinger.felicitas.Sessions` |
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |
 | Share Preview | its link card fills the squircle | `com.rafaelmardojai.SharePreview` |
+| Shortwave | on a white plate | `de.haeckerfelix.Shortwave` |
 | Shotwell | squircle drawing from Yaru | `org.gnome.Shotwell` |
 | Signal | its colour fills the squircle | `org.signal.Signal` |
 | Software Updater | on a light grey plate | `system-software-update` |
@@ -158,6 +164,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Tangram | its pieces fill the squircle | `re.sonny.Tangram` |
 | Terminal | squircle drawing from Yaru | `org.gnome.Ptyxis` |
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |
+| Text Pieces | on a dark plate | `io.gitlab.liferooter.TextPieces` |
 | Transmission | squircle drawing from Yaru | `com.transmissionbt.Transmission` |
 | Tuba | on a dark plate | `dev.geopjr.Tuba` |
 | Upscaler | squircle drawing from the app's own icon | `io.gitlab.theevilskeleton.Upscaler` |
@@ -172,6 +179,8 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Weather | fills the squircle | `org.gnome.Weather` |
 | Web | on the cream plate | `org.gnome.Epiphany` |
 | Webfont Bundler | its gift box is the squircle | `com.rafaelmardojai.WebfontKitGenerator` |
+| Wike | a serif W on a white plate | `com.github.hugolabe.Wike` |
+| Wordbook | its blue book is the squircle, pages below | `dev.mufeed.Wordbook` |
 | Workbench | its wooden board is the squircle | `re.sonny.Workbench` |
 | Zen Browser | fills the squircle | `app.zen_browser.zen` |
 | Zoom | its round shape fills the squircle | `us.zoom.Zoom` |

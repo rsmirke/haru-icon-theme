@@ -89,8 +89,9 @@ ICONS = {
     "ca.vlacroix.Tally": dict(tile=(8, 28, 120, 104), fill={1}, drop={0}, scale=0.85, offset=(0.294, -3.53)),
     # Secrets: the purple safe is the squircle, door and hinges inside, centred on the dial
     "org.gnome.World.Secrets": dict(tile=(12, 12, 116, 108), fill={1}, drop={0}, scale=0.85, offset=(0.294, 0.294)),
-    # Podcasts: the red cassette is the squircle, its tape guard on the bottom edge
-    "org.gnome.Podcasts": dict(tile=(8, 28, 120, 116), fill={1}, drop={0}, stretch={2, 3}, scale=0.95),
+    # Podcasts: the red cassette is the squircle, lit from the top, its tape guard on the bottom edge
+    "org.gnome.Podcasts": dict(tile=(8, 28, 120, 116), drop={0, 1}, stretch={2, 3}, plate=("#F66151", "#E01B24"),
+                               scale=0.95),
     # Webfont Bundler: the gift box is the squircle. NOTE: art/com.rafaelmardojai.WebfontKitGenerator.svg then has a
     # lid rect and a ribbon rect added by hand so both reach the squircle's top; regenerating loses them.
     "com.rafaelmardojai.WebfontKitGenerator": dict(tile=(20, 4, 108, 124), fill={0}, stretch={1, 2, 4, 5}, scale=0.85),
@@ -138,6 +139,14 @@ ICONS = {
     #     its right corners follow the squircle, panels inside an inset squircle, fold in the top-left corner.
     #   org.gnome.gitlab.YaLTeR.VideoTrimmer: drawn new in the app's colours: film strip filling the squircle,
     #     yellow sides from its trim brackets.
+    #   org.gnome.World.Iotas: drawn new after MacTahoe's notebook, Yaru-faceted: orange cover squircle (darker
+    #     spine strip, lower-half facet, red band) over a page stack that follows the squircle, dark orange back
+    #     cover showing under and left of the pages, blue bookmark.
+    #   dev.mufeed.Wordbook: drawn new the same way: blue cover with the "Wr" title band centred, page stack,
+    #     dark blue hardcover under and left of the pages, red bookmark; "Wr" is the app's own glyph.
+    #   com.github.hugolabe.Wike: a serif W (the glyph from Wordbook's icon) on a white plate, like MacTahoe.
+    #   io.github.diegoivan.pdf_metadata_editor (Paper Clip): white page fills the squircle with grey lines drawn
+    #     inset 20 px; the app's orange sheet moved left 16 and its clip at 0.6, composed at scale 0.8.
     #   se.sjoerd.Graphs: rings, punch holes and fold removed from the app icon, then composed with
     #     tile=(16, 28, 120, 96), white plate, scale 0.9, offset (-1.667, -2.778).
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg

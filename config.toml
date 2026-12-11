@@ -109,7 +109,7 @@ terminal_bottom = "#3A1A38"
 "com.rafaelmardojai.SharePreview" = "art"    # Share Preview: the link card fills the squircle
 "ca.vlacroix.Tally" = "art"                  # Tally: the red counter is the squircle
 "org.gnome.World.Secrets" = "art"            # Secrets: the purple safe is the squircle
-"org.gnome.Podcasts" = "art"                 # Podcasts: the red cassette is the squircle
+"org.gnome.Podcasts" = "art"                 # Podcasts: the red cassette is the squircle, lit from the top
 "com.rafaelmardojai.WebfontKitGenerator" = "art"# Webfont Bundler: the gift box is the squircle
 "app.drey.Elastic" = "art"                   # Elastic: the blueprint is the squircle
 "re.sonny.Commit" = "art"                    # Commit: the white tile is the squircle
@@ -129,6 +129,10 @@ terminal_bottom = "#3A1A38"
 "studio.planetpeanut.Bobby" = "art"          # Bobby: the white sheet fills the squircle
 "org.gnome.Solanum" = "art"                  # Solanum: the tomato is a top-lit red plate
 "io.github.finefindus.Hieroglyphic" = "art"  # Hieroglyphic: the papyrus fills the squircle, lit from the top
+"org.gnome.World.Iotas" = "art"              # Iotas: the orange notebook is the squircle, pages and back cover below
+"dev.mufeed.Wordbook" = "art"                # Wordbook: the blue book is the squircle, title centred, pages below
+"com.github.hugolabe.Wike" = "art"           # Wike: a serif W on a white plate, like MacTahoe
+"io.github.diegoivan.pdf_metadata_editor" = "art"  # Paper Clip: the page fills the squircle, sheet and clip centred
 "com.pojtinger.felicitas.Sessions" = "art"   # Sessions: flat dial seen from the top, grey ring on white
 "info.febvre.Komikku" = "art"                # Komikku: the comic page fills the squircle, red spine on the right
 "org.gnome.gitlab.YaLTeR.VideoTrimmer" = "art"  # Video Trimmer: the film strip fills the squircle, yellow sides
@@ -447,3 +451,36 @@ plate_bottom = "#241F31"
 rim_top_alpha = 0.45
 rim_bottom_alpha = 0.18
 icon = "curtail-no-photo-corner.svg"  # art/: the app icon without the photo corner peeking out on the right
+
+[overrides."org.gnome.Connections"]  # Connections: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."io.gitlab.liferooter.TextPieces"]  # Text Pieces: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."com.belmoussaoui.Authenticator"]  # Authenticator: the whole lock on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+icon = "authenticator-no-hidden.svg"  # art/: the app icon without its hidden layers
+
+[overrides."de.haeckerfelix.Shortwave"]  # Shortwave: on a white plate, like MacTahoe (11 Dec 2026)
+style = "logo"
+plate_top = "#FFFFFF"
+plate_bottom = "#F0F0F0"
+
+[overrides."com.cassidyjames.clairvoyant"]  # Clairvoyant: on a white plate (11 Dec 2026)
+style = "logo"
+plate_top = "#FFFFFF"
+plate_bottom = "#F0F0F0"
+icon = "clairvoyant-no-hidden.svg"  # art/: the app icon without its hidden layer

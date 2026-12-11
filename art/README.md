@@ -43,3 +43,8 @@ orange recoloured to Polari's green. It stays under CC BY-SA 4.0.
 
 `curtail-no-photo-corner.svg` is Curtail's own icon (https://github.com/Huluti/Curtail, GPL-3.0) with the
 corner of the photo that peeks out on the right removed, so the press can be centred. It stays under GPL-3.0.
+
+`authenticator-no-hidden.svg` and `clairvoyant-no-hidden.svg` are Authenticator's
+(https://gitlab.gnome.org/World/Authenticator, GPL-3.0-or-later) and Clairvoyant's
+(https://github.com/cassidyjames/clairvoyant, GPL-3.0-or-later) own icons with their hidden
+(`display:none`) layers removed, so the plate renderer sizes them right. They stay under GPL-3.0-or-later.
