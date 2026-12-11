@@ -46,7 +46,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Eloquent | squircle drawing from the app's own icon | `re.sonny.Eloquent` |
 | Evolution | squircle drawing from Yaru | `org.gnome.Evolution` |
 | Extension Manager | fills the squircle | `com.mattjakeman.ExtensionManager` |
-| Files | on the cream plate | `org.gnome.Nautilus` |
+| Files | Yaru's folder as Suru's white folder, on Suru's warm grey | `org.gnome.Nautilus` |
 | Firefox | on a white plate | `haru-firefox_firefox` |
 | Firmware Updater | fills the squircle | `haru-firmware-updater_firmware-updater` |
 | Flatseal | on a black plate | `com.github.tchx84.Flatseal` |
