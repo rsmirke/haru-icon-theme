@@ -100,6 +100,7 @@ terminal_bottom = "#3A1A38"
 "org.gnome.design.Lorem" = "art"             # Lorem: the page fills the squircle, red corners inside
 "dev.geopjr.Collision" = "art"               # Collision: its yellow block fills the squircle, lit from the top
 "re.sonny.Tangram" = "art"                   # Tangram: its pieces fill the squircle, lines carried to the edges
+"com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
 "org.gnome.font-viewer" = "filled"           # Fonts
