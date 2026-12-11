@@ -38,7 +38,8 @@ terminal_bottom = "#3A1A38"
 #               background = "#FFFFFF"            (filled icons: colour behind clipped corners)
 #               plate_top = "#7C7B82"             (logo icons: plate colour, top ...)
 #               plate_bottom = "#46454C"          (... and bottom)
-#               disc_inset = 0.88 / disc_fill = "#000000"  (disc icons: where the disc ends / one colour outside it)
+#               disc_inset = 0.88 / disc_fill = "#000000"  (disc icons: where the disc ends / one colour outside it,
+#                                                            or ["#top", "#bottom"] for a gradient)
 #               shadow_opacity = 0                (logo icons: no contact shadow)
 #               rim_top_alpha = 0.45              (this icon's rim brightness, top / bottom)
 #               rim_bottom_alpha = 0.18
@@ -223,10 +224,10 @@ plate_bottom = "#F0F0F0"
 style = "disc"
 
 
-[overrides."org.gnome.Settings"]  # Settings: plate = the gear's own dark disc (16 Nov 2026)
-style = "logo"
-plate_top = "#4F4F4F"
-plate_bottom = "#5C5C5C"
+[overrides."org.gnome.Settings"]  # Settings: the gear's dark disc on a gradient of its light ring's greys (11 Dec 2026)
+style = "disc"
+disc_inset = 0.775
+disc_fill = ["#EAEAEA", "#D5D5D5"]
 
 [overrides."system-software-update"]  # Software Updater: plate = its own dark disc (16 Nov 2026)
 style = "logo"

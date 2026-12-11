@@ -506,8 +506,14 @@ def render_master(src, info, style, cfg, opts):
         c = MASTER / 2
         r = plate / 2 * float(opts.get("disc_inset", 0.97))
         # disc_fill: one flat colour outside the disc instead of its edge colours (e.g. OBS,
-        # whose disc has a white ring that would otherwise be carried outwards)
-        fill = hex_rgb(opts["disc_fill"]) + (255,) if "disc_fill" in opts else None
+        # whose disc has a white ring that would otherwise be carried outwards), or two
+        # colours [top, bottom] for a gradient
+        fill = opts.get("disc_fill")
+        if isinstance(fill, list):
+            # two colours: a smooth top-to-bottom gradient outside the disc
+            grad = vgradient(MASTER, hex_rgb(fill[0]), hex_rgb(fill[1])).load()
+        elif fill:
+            fill = hex_rgb(fill) + (255,)
         for y in range(MASTER):
             dy = y + 0.5 - c
             for x in range(MASTER):
@@ -517,7 +523,7 @@ def render_master(src, info, style, cfg, opts):
                     dp[x, y] = sp[x, y][:3] + (255,)
                 else:
                     if fill:
-                        dp[x, y] = fill
+                        dp[x, y] = grad[x, y] if isinstance(fill, list) else fill
                         continue
                     f = r / d
                     dp[x, y] = sp[int(c + dx * f), int(c + dy * f)][:3] + (255,)
