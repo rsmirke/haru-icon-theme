@@ -20,6 +20,12 @@ crescent), without MacTahoe's background or shadow. Haru puts it on its own
 white plate. This file stays under GPL-3.0. The Eclipse logo is a trademark of
 the Eclipse Foundation.
 
+`org.gnome.Resources.svg` combines Yaru's gauge (`net.nokyan.Resources`,
+CC BY-SA 4.0) with the needle and hub from Resources' own icon
+(https://github.com/nokyan/resources, GPL-3.0). Its dial is recoloured purple-grey
+and it sits on a white plate. Because of the GPL-3.0 needle, this file is under
+GPL-3.0 (CC BY-SA 4.0 artwork may be adapted under GPL-3.0).
+
 The `org.libreoffice.LibreOffice.*.svg` drawings are made with
 `tools/libreoffice-art.py` from Yaru's LibreOffice icons: the coloured page
 fills the squircle with a folded corner, and the start centre's page is a

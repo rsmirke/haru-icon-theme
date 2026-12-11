@@ -38,7 +38,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Dialect | on a white plate | `app.drey.Dialect` |
 | Discord | its round shape fills the squircle | `haru-discord_discord` |
 | Disk Usage Analyzer | its pie fills the squircle | `org.gnome.baobab` |
-| Disks | on a soft black plate | `org.gnome.DiskUtility` |
+| Disks | Yaru's drive drawing fills the squircle | `org.gnome.DiskUtility` |
 | Document Scanner | squircle drawing from Yaru | `org.gnome.SimpleScan` |
 | Document Viewer | squircle drawing from Yaru | `org.gnome.Papers` |
 | Ear Tag | on a white plate | `app.drey.EarTag` |
@@ -95,7 +95,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Proton VPN | on the cream plate | `haru-proton-vpn_proton-vpn` |
 | Rappel | on the cream plate | `haru-rappel_rappel` |
 | Rappel | on a dark grey plate | `io.github.rsmirke.Rappel` |
-| Resources | on a plate in its own colour | `org.gnome.Resources` |
+| Resources | Yaru's gauge with the app's needle, on white | `org.gnome.Resources` |
 | Rhythmbox | squircle drawing from Yaru | `org.gnome.Rhythmbox3` |
 | Security Center | on a white plate | `haru-desktop-security-center_desktop-security-center` |
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |

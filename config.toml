@@ -274,12 +274,8 @@ style = "disc"
 [overrides."org.gnome.baobab"]  # Disk Usage Analyzer: the pie fills the squircle (10 Dec 2026)
 style = "disc"
 
-[overrides."org.gnome.DiskUtility"]  # Disks: Yaru icon on soft black, brighter rim (14 Nov 2026)
-style = "logo"
-plate_top = "#3C3C3F"
-plate_bottom = "#1A1A1C"
-rim_top_alpha = 0.45
-rim_bottom_alpha = 0.18
+[overrides."org.gnome.DiskUtility"]  # Disks: Yaru's drive drawing fills the squircle (11 Dec 2026)
+style = "art"
 
 # Round 6 (14 Nov 2026)
 [overrides."app.drey.Dialect"]  # Dialect
@@ -302,12 +298,8 @@ plate_bottom = "#B5E3E2"
 style = "art"
 art = "org.gnome.Ptyxis-black.svg"
 
-[overrides."org.gnome.Resources"]  # Resources: its dial's dark navy, a little greyed (14 Nov 2026)
-style = "logo"
-plate_top = "#453C5D"
-plate_bottom = "#211D2B"
-rim_top_alpha = 0.45
-rim_bottom_alpha = 0.18
+[overrides."org.gnome.Resources"]  # Resources: Yaru's gauge with the app's needle, purple-grey dial, on white (11 Dec 2026)
+style = "art"
 
 # Round 7 (14 Nov 2026): plates from each icon's own colours
 

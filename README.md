@@ -135,5 +135,7 @@ apps' own icons.
 - `art/eclipse-logo-mactahoe.svg`: the Eclipse logo as drawn in
   [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) by vinceliuice,
   [GPL-3.0](COPYING).
+- `art/org.gnome.Resources.svg`: Yaru's gauge with the needle from
+  [Resources](https://github.com/nokyan/resources)' own icon, [GPL-3.0](COPYING).
 
 Not affiliated with Canonical, GNOME or Apple.
