@@ -89,7 +89,7 @@ terminal_bottom = "#3A1A38"
 "org.gnome.Shotwell" = "art"
 "com.transmissionbt.Transmission" = "art"    # Yaru's Transmission drawing
 # Final as they are (17 Nov 2026): pinned so they keep this look
-"org.gnome.Nautilus" = "art"                 # Files: Suru-style white folder on warm grey (11 Dec 2026)
+"org.gnome.Nautilus" = "art"                 # Files: Suru-style white folder on a top-lit warm grey (11 Dec 2026)
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
 "org.gnome.font-viewer" = "filled"           # Fonts
