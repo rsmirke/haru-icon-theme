@@ -40,3 +40,6 @@ orange recoloured to Polari's green. It stays under CC BY-SA 4.0.
 
 `io.github.mrvladus.List.svg` (Errands) redraws the layout of Yaru's `org.gnome.Todo` icon
 (CC BY-SA 4.0) in Errands' yellow and purple. It stays under CC BY-SA 4.0.
+
+`curtail-no-photo-corner.svg` is Curtail's own icon (https://github.com/Huluti/Curtail, GPL-3.0) with the
+corner of the photo that peeks out on the right removed, so the press can be centred. It stays under GPL-3.0.

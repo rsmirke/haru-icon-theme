@@ -116,6 +116,13 @@ ICONS = {
     # Concessio: the green badge is the squircle, the cards behind it dropped, strap kept
     "io.github.ronniedroid.concessio": dict(tile=(24.7, 10.4, 104.9, 120), drop=set(range(14)),
                                             plate=("#57E389", "#33D17A"), scale=0.85, offset=(0, 3.82)),
+    # Bobby: the white sheet is the squircle, the blue sheet behind it dropped
+    "studio.planetpeanut.Bobby": dict(tile=(32, 32, 120, 112), fill={11}, drop=set(range(11)), scale=0.9),
+    # Solanum: the tomato is a top-lit red plate, leaf and hand on it
+    "org.gnome.Solanum": dict(tile=(4, 4, 124, 124), drop={0, 1}, plate=("#F66151", "#C01C28"), scale=0.9),
+    # Hieroglyphic: the papyrus is the squircle (rolls and shade dropped), lit from the top, eye centred
+    "io.github.finefindus.Hieroglyphic": dict(tile=(20, 28, 112, 116), drop={0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14},
+                                              plate=("#F9F06B", "#F5C211"), scale=0.85, offset=(-5.29, 1.765)),
     # Hand-made, not listed here (re-running own-art would not reproduce them):
     #   io.github.mrvladus.List (Errands): Yaru To Do's layout redrawn in Errands' yellow and purple.
     #   org.gnome.World.PikaBackup: purple plate, the stack's layers as bands along the bottom, clock centred.
@@ -125,6 +132,12 @@ ICONS = {
     #     squircle with its dark blue roll on the left.
     #   eu.fortysixandtwo.chessclock (Chess Clock): composed with tile=(4, 36, 124, 108), stretch={4, 5},
     #     drop={0, 1, 2, 3}, scale 0.95, then the two wood fills swapped for top-lit gradients by hand.
+    #   com.pojtinger.felicitas.Sessions: flat top view, the app's ring, ticks, red sectors and display on a
+    #     white plate (metal rim, shadow and white face dropped), scale 0.92 about (64, 61).
+    #   info.febvre.Komikku: drawn new from the app's panels: red spine plate, the page a squircle shifted left so
+    #     its right corners follow the squircle, panels inside an inset squircle, fold in the top-left corner.
+    #   org.gnome.gitlab.YaLTeR.VideoTrimmer: drawn new in the app's colours: film strip filling the squircle,
+    #     yellow sides from its trim brackets.
     #   se.sjoerd.Graphs: rings, punch holes and fold removed from the app icon, then composed with
     #     tile=(16, 28, 120, 96), white plate, scale 0.9, offset (-1.667, -2.778).
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg

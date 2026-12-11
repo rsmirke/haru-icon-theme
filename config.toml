@@ -126,6 +126,12 @@ terminal_bottom = "#3A1A38"
 "com.rafaelmardojai.Blanket" = "art"         # Blanket: the checked blanket fills the squircle
 "io.github.ronniedroid.concessio" = "art"    # Concessio: the green badge is the squircle
 "eu.fortysixandtwo.chessclock" = "art"       # Chess Clock: the two wood halves fill the squircle
+"studio.planetpeanut.Bobby" = "art"          # Bobby: the white sheet fills the squircle
+"org.gnome.Solanum" = "art"                  # Solanum: the tomato is a top-lit red plate
+"io.github.finefindus.Hieroglyphic" = "art"  # Hieroglyphic: the papyrus fills the squircle, lit from the top
+"com.pojtinger.felicitas.Sessions" = "art"   # Sessions: flat dial seen from the top, grey ring on white
+"info.febvre.Komikku" = "art"                # Komikku: the comic page fills the squircle, red spine on the right
+"org.gnome.gitlab.YaLTeR.VideoTrimmer" = "art"  # Video Trimmer: the film strip fills the squircle, yellow sides
 "com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
@@ -405,3 +411,39 @@ rim_bottom_alpha = 0.18
 style = "logo"
 plate_top = "#FFA348"
 plate_bottom = "#FF7800"
+
+[overrides."org.gaphor.Gaphor"]  # Gaphor: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."de.haeckerfelix.AudioSharing"]  # Audio Sharing: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."dev.geopjr.Tuba"]  # Tuba: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."re.sonny.Junction"]  # Junction: on a dark plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+
+[overrides."com.github.huluti.Curtail"]  # Curtail: on a dark plate, centred (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"
+rim_top_alpha = 0.45
+rim_bottom_alpha = 0.18
+icon = "curtail-no-photo-corner.svg"  # art/: the app icon without the photo corner peeking out on the right
