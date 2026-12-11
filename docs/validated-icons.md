@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 111 icons**
+**Validated: 112 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -24,6 +24,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Audio Player | on a plate in its own colour | `org.gnome.Decibels` |
 | Backups | squircle drawing from Yaru | `org.gnome.DejaDup` |
 | Bazaar | squircle drawing from the app's own icon | `io.github.kolunmi.Bazaar` |
+| Biblioteca | the page fills the squircle, orange spine down the left | `app.drey.Biblioteca` |
 | Binary | its dark green screen fills the squircle | `io.github.fizzyizzy05.binary` |
 | Blanket | on a light blue plate | `com.rafaelmardojai.Blanket` |
 | Bottles | on the cream plate | `com.usebottles.bottles` |

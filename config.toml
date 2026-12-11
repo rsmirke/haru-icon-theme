@@ -93,6 +93,7 @@ terminal_bottom = "#3A1A38"
 # GNOME Circle (11 Dec 2026)
 "io.bassi.Amberol" = "art"                   # Amberol: white disc on a blue gradient
 "io.github.fizzyizzy05.binary" = "art"       # Binary: its dark green screen fills the squircle
+"app.drey.Biblioteca" = "art"                # Biblioteca: the page fills the squircle, orange spine down the left
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
 "org.gnome.font-viewer" = "filled"           # Fonts

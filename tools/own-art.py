@@ -49,6 +49,10 @@ ICONS = {
                                                 behind={8, 9, 10, 11, 12}, fill="#986a44")),
     # Binary: the dark green screen fills the squircle (light green frame dropped); digits centred
     "io.github.fizzyizzy05.binary": dict(tile=(16, 12, 112, 108), fill={2}, drop={0, 1}, scale=0.9, offset=(0.8, -2.2)),
+    # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
+    # then has the spine's stretch changed by hand so it runs the full height; regenerating undoes it.
+    "app.drey.Biblioteca": dict(tile=(12, 12, 116, 124), drop={0, 2, 5, 6, 7, 8, 9, 10}, stretch={1},
+                                plate=("#FBFAF9", "#EAE8E4"), scale=0.95, offset=(6, 4)),
     # Amberol: white disc on a blue gradient (body and rings dropped), centred. NOTE: art/io.bassi.Amberol.svg
     # then has the white group's faint 20 % highlight arc removed by hand; regenerating brings it back.
     "io.bassi.Amberol": dict(tile=(8, 4, 120, 124), drop={0, 1, 2}, plate=("#62A0EA", "#1A5FB4"), scale=0.95,
