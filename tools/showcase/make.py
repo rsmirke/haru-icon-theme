@@ -1,4 +1,5 @@
-"""README showcase images: python3 tools/showcase/make.py (writes docs/showcase.jpg, docs/yaru-vs-haru.jpg).
+"""README showcase images: python3 tools/showcase/make.py (writes docs/showcase.jpg, docs/yaru-vs-haru.jpg;
+docs/preview.png comes from tools/showcase/preview.py).
 Only Yaru, GNOME and LibreOffice icons: brand logos are never shipped here."""
 import random, hicon
 from PIL import Image, ImageDraw, ImageFont, ImageFilter

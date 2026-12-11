@@ -11,13 +11,13 @@ def opts_for(key):
     o = cfg["overrides"].get(key, {})
     return {"style": o} if isinstance(o, str) else dict(o)
 
-def haru(key, size=256, yaru_name=None):
+def haru(key, size=256, yaru_name=None, src=None):
     opts = opts_for(key)
     style = opts.get("style")
     if style == "art":
         a = Path(os.path.expanduser(str(opts.get("art", f"{key}.svg"))))
         src = a if a.is_absolute() else ART / a
-    else:
+    elif src is None:
         src, _ = look.resolve(yaru_name or key)
     s = h.Source(src); info = h.analyse(s.img)
     if not style:
