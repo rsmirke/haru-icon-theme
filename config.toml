@@ -229,10 +229,11 @@ style = "disc"
 disc_inset = 0.775
 disc_fill = ["#EAEAEA", "#D5D5D5"]
 
-[overrides."system-software-update"]  # Software Updater: plate = its own dark disc (16 Nov 2026)
+[overrides."system-software-update"]  # Software Updater: larger emblem on a light grey plate (11 Dec 2026)
 style = "logo"
-plate_top = "#434343"
-plate_bottom = "#777777"
+logo_size = 0.86
+plate_top = "#EBEBEB"
+plate_bottom = "#D2D2D2"
 
 [overrides."org.gnome.Sysprof"]  # Sysprof: the dial's grey ring becomes the squircle (10 Dec 2026)
 style = "disc"

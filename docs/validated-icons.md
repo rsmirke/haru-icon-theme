@@ -101,7 +101,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |
 | Shotwell | squircle drawing from Yaru | `org.gnome.Shotwell` |
 | Signal | its colour fills the squircle | `org.signal.Signal` |
-| Software Updater | on a plate in its own colour | `system-software-update` |
+| Software Updater | on a light grey plate | `system-software-update` |
 | Sound Recorder | squircle drawing from Yaru | `org.gnome.SoundRecorder` |
 | Spider | squircle drawing from the app's own icon | `io.github.zaedus.spider` |
 | Steam | its round shape fills the squircle | `com.valvesoftware.Steam` |
