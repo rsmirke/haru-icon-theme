@@ -56,7 +56,9 @@ ICONS = {
     # Gradia: the gradient fills the squircle, corner marks centred. NOTE: art/be.alexandervanhee.gradia.svg then has
     # the white card moved up 2.75 by hand so it is centred too; regenerating undoes it.
     "be.alexandervanhee.gradia": dict(tile=(12, 12, 116, 116), fill={1}, drop={0}, scale=0.9, offset=(0.3, 3.05)),
-    # Lorem: the page fills the squircle, its red corners (without their dark sides) fully inside
+    # Lorem: the page fills the squircle, its red corners (without their dark sides) fully inside. NOTE:
+    # art/org.gnome.design.Lorem.svg then has the corners moved down 1.75 and the text up 1.75 by hand,
+    # so both are centred; regenerating undoes it.
     "org.gnome.design.Lorem": dict(tile=(12, 12, 116, 116), fill={0}, drop={1, 4, 6, 8}, scale=0.8),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height; regenerating undoes it.
