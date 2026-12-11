@@ -556,6 +556,16 @@ def render_master(src, info, style, cfg, opts):
     else:
         canvas.alpha_composite(vgradient(MASTER, hex_rgb(opts.get("plate_top", co["plate_top"])),
                                          hex_rgb(opts.get("plate_bottom", co["plate_bottom"]))))
+    if "plate_fold" in opts:
+        # a fold across the plate (e.g. Camera's body): everything above it in one flat colour
+        fy = round(off + plate * float(opts["plate_fold"]))
+        canvas.paste(Image.new("RGBA", (MASTER, fy), hex_rgb(opts["plate_fold_top"]) + (255,)), (0, 0))
+    if "plate_dot" in opts:
+        # a small dot on the plate (e.g. Camera's red recording light): centre x, y and radius
+        # as fractions of the plate, and its colour
+        dx, dy, dr, dc = opts["plate_dot"]
+        cx, cy, r = off + plate * float(dx), off + plate * float(dy), plate * float(dr)
+        ImageDraw.Draw(canvas).ellipse((cx - r, cy - r, cx + r, cy + r), fill=hex_rgb(dc) + (255,))
     bb = info["body"]
     longest = max(bb[2] - bb[0], bb[3] - bb[1])
     k = plate * float(opts.get("logo_size", sh["logo_size"])) / longest

@@ -44,6 +44,8 @@ terminal_bottom = "#3A1A38"
 #               rim_bottom_alpha = 0.18
 #               plate_checker = ["#D8B48A", "#A97D56"]  (a board pattern instead of a gradient)
 #               checker_size = 4
+#               plate_fold = 0.32 / plate_fold_top = "#F0F0F1"  (logo icons: a fold across the plate, flat colour above it)
+#               plate_dot = [0.87, 0.13, 0.032, "#DF382C"]  (logo icons: a dot at x, y, radius as plate fractions)
 [overrides]
 # Your picks (9 Nov 2026): Yaru's own drawing filling the squircle ...
 "org.gnome.Maps" = "art"
@@ -255,10 +257,13 @@ plate_top = "#55545B"
 plate_bottom = "#2A292F"
 
 # Per-app choices
-[overrides."org.gnome.Snapshot"]  # Camera
+[overrides."org.gnome.Snapshot"]  # Camera: white plate with a faint fold and a red dot, from the app's old icon (11 Dec 2026)
 style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#EAEAEC"
+plate_fold = 0.32
+plate_fold_top = "#F0F0F1"
+plate_dot = [0.87, 0.13, 0.032, "#DF382C"]
 
 
 [overrides."preferences-system-network"]  # Advanced Network Configuration: the globe fills the squircle (10 Dec 2026)

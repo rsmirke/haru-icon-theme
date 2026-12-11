@@ -28,7 +28,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Builder | squircle drawing from Yaru | `org.gnome.Builder` |
 | Calculator | fills the squircle | `org.gnome.Calculator` |
 | Calendar | fills the squircle | `org.gnome.Calendar` |
-| Camera | on a white plate | `org.gnome.Snapshot` |
+| Camera | on a white plate with a fold and a red dot | `org.gnome.Snapshot` |
 | Characters | fills the squircle | `org.gnome.Characters` |
 | Chess | on a wooden chessboard plate | `org.gnome.Chess` |
 | Claude | fills the squircle | `claude-desktop` |
