@@ -61,7 +61,8 @@ ICONS = {
     # so both are centred; regenerating undoes it.
     "org.gnome.design.Lorem": dict(tile=(12, 12, 116, 116), fill={0}, drop={1, 4, 6, 8}, scale=0.8),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
-    # then has the spine's stretch changed by hand so it runs the full height; regenerating undoes it.
+    # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
+    # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.
     "app.drey.Biblioteca": dict(tile=(12, 12, 116, 124), drop={0, 2, 5, 6, 7, 8, 9, 10}, stretch={1},
                                 plate=("#FBFAF9", "#EAE8E4"), scale=0.95, offset=(6, 4)),
     # Amberol: white disc on a blue gradient (body and rings dropped), centred. NOTE: art/io.bassi.Amberol.svg
