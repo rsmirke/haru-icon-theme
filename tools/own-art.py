@@ -99,6 +99,9 @@ ICONS = {
                              offset=(0.3125, 2.8125)),
     # Commit: the white tile is the squircle, branch and pencil centred
     "re.sonny.Commit": dict(tile=(8, 8, 120, 120), fill={0}, drop={7}, scale=0.85, offset=(-17.65, -4.12)),
+    # Workbench: the wooden board is the squircle, lit from the top; tools centred
+    "re.sonny.Workbench": dict(tile=(8, 28, 120, 112), drop={0, 1}, plate=("#A27A55", "#865E3C"), scale=0.75,
+                               offset=(1, 7.333)),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.

@@ -113,6 +113,7 @@ terminal_bottom = "#3A1A38"
 "com.rafaelmardojai.WebfontKitGenerator" = "art"# Webfont Bundler: the gift box is the squircle
 "app.drey.Elastic" = "art"                   # Elastic: the blueprint is the squircle
 "re.sonny.Commit" = "art"                    # Commit: the white tile is the squircle
+"re.sonny.Workbench" = "art"                 # Workbench: the wooden board is the squircle
 "com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
@@ -364,3 +365,13 @@ plate_bottom = "#241F31"
 [overrides."io.github.sepehr_rs.Sudoku"]  # Sudoku: uses Yaru's Sudoku drawing, like GNOME Sudoku (11 Dec 2026)
 style = "filled"
 icon = "/usr/share/icons/Yaru/256x256@2x/apps/sudoku-app.png"
+
+[overrides."org.gnome.Manuals"]  # Manuals: on a soft black plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3C3C3F"
+plate_bottom = "#1A1A1C"
+
+[overrides."de.schmidhuberj.DieBahn"]  # Railway: on a dark purple-grey plate (11 Dec 2026)
+style = "logo"
+plate_top = "#3D3846"
+plate_bottom = "#241F31"

@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 133 icons**
+**Validated: 136 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -93,6 +93,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Logs | squircle drawing from Yaru | `org.gnome.Logs` |
 | Lorem | its page fills the squircle | `org.gnome.design.Lorem` |
 | Mahjongg | squircle drawing from Yaru | `org.gnome.Mahjongg` |
+| Manuals | on a soft black plate | `org.gnome.Manuals` |
 | Maps | squircle drawing from Yaru | `org.gnome.Maps` |
 | Metadata Cleaner | squircle drawing from the app's own icon | `io.gitlab.metadatacleaner.metadatacleaner` |
 | Micro | its round shape fills the squircle | `micro` |
@@ -112,6 +113,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Proton Mail | fills the squircle | `haru-proton-mail_proton-mail` |
 | Proton Pass | fills the squircle | `haru-proton-pass_proton-pass` |
 | Proton VPN | on the cream plate | `haru-proton-vpn_proton-vpn` |
+| Railway | on a dark purple-grey plate | `de.schmidhuberj.DieBahn` |
 | Rappel | on the cream plate | `haru-rappel_rappel` |
 | Rappel | on a dark grey plate | `io.github.rsmirke.Rappel` |
 | Resources | Yaru's gauge with the app's needle, on white | `org.gnome.Resources` |
@@ -144,5 +146,6 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Weather | fills the squircle | `org.gnome.Weather` |
 | Web | on the cream plate | `org.gnome.Epiphany` |
 | Webfont Bundler | its gift box is the squircle | `com.rafaelmardojai.WebfontKitGenerator` |
+| Workbench | its wooden board is the squircle | `re.sonny.Workbench` |
 | Zen Browser | fills the squircle | `app.zen_browser.zen` |
 | Zoom | its round shape fills the squircle | `us.zoom.Zoom` |
