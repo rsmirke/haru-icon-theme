@@ -9,7 +9,7 @@ drawings, or Haru's automatic rules), so you can uninstall any of these apps:
 Haru removes its icon, and if you install the app again later it draws the
 same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 
-**Validated: 127 icons**
+**Validated: 130 icons**
 
 | App | Look | Icon name |
 |---|---|---|
@@ -72,7 +72,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Image Viewer | squircle drawing from Yaru | `org.gnome.Loupe` |
 | ImageMagick (color depth=q16) | squircle drawing from the app's own icon | `display-im7.q16` |
 | Inkscape | on the cream plate | `org.inkscape.Inkscape` |
-| Keypunch | on a dark purple-grey plate | `no.bragefuglseth.Keypunch` |
+| Keypunch | on a dark purple-grey plate, at the usual size | `no.bragefuglseth.Keypunch` |
 | Language Support | squircle drawing from Yaru | `preferences-desktop-locale` |
 | LibreOffice | squircle drawing from Yaru | `org.libreoffice.LibreOffice.startcenter` |
 | LibreOffice (.deb) | squircle drawing from Yaru | `libreoffice-startcenter` |
@@ -104,6 +104,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | OBS Studio | its round shape fills the squircle | `haru-obs-studio_obs-studio` |
 | Obsidian | fills the squircle | `haru-obsidian_obsidian` |
 | Passwords and Keys | its ring fills the squircle | `org.gnome.seahorse.Application` |
+| Podcasts | its red cassette is the squircle | `org.gnome.Podcasts` |
 | Proton Calendar | fills the squircle | `haru-io.github.zaedus.spider.lojouofrzn` |
 | Proton Drive | fills the squircle | `haru-io.github.zaedus.spider.nwevjqyllu` |
 | Proton Mail | fills the squircle | `haru-proton-mail_proton-mail` |
@@ -113,6 +114,7 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Rappel | on a dark grey plate | `io.github.rsmirke.Rappel` |
 | Resources | Yaru's gauge with the app's needle, on white | `org.gnome.Resources` |
 | Rhythmbox | squircle drawing from Yaru | `org.gnome.Rhythmbox3` |
+| Secrets | its purple safe is the squircle | `org.gnome.World.Secrets` |
 | Security Center | on a white plate | `haru-desktop-security-center_desktop-security-center` |
 | Settings | its dark disc on a light grey gradient | `org.gnome.Settings` |
 | Share Preview | its link card fills the squircle | `com.rafaelmardojai.SharePreview` |
@@ -122,9 +124,10 @@ same icon again. Anki's drawing is kept on this laptop in `~/.config/haru/art`.
 | Sound Recorder | squircle drawing from Yaru | `org.gnome.SoundRecorder` |
 | Spider | squircle drawing from the app's own icon | `io.github.zaedus.spider` |
 | Steam | its round shape fills the squircle | `com.valvesoftware.Steam` |
-| Sudoku | fills the squircle | `io.github.sepehr_rs.Sudoku` |
+| Sudoku | Yaru's Sudoku drawing, like GNOME Sudoku | `io.github.sepehr_rs.Sudoku` |
 | Sudoku | fills the squircle | `org.gnome.Sudoku` |
 | Sysprof | its dial fills the squircle | `org.gnome.Sysprof` |
+| Tally | its red counter is the squircle | `ca.vlacroix.Tally` |
 | Tangram | its pieces fill the squircle | `re.sonny.Tangram` |
 | Terminal | squircle drawing from Yaru | `org.gnome.Ptyxis` |
 | Text Editor | squircle drawing from Yaru | `org.gnome.TextEditor` |

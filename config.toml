@@ -107,6 +107,9 @@ terminal_bottom = "#3A1A38"
 "com.github.ADBeveridge.Raider" = "art"      # File Shredder: the dark bin is the squircle
 "io.github.idevecore.Valuta" = "art"         # Valuta: the banknote fills the squircle
 "com.rafaelmardojai.SharePreview" = "art"    # Share Preview: the link card fills the squircle
+"ca.vlacroix.Tally" = "art"                  # Tally: the red counter is the squircle
+"org.gnome.World.Secrets" = "art"            # Secrets: the purple safe is the squircle
+"org.gnome.Podcasts" = "art"                 # Podcasts: the red cassette is the squircle
 "com.feaneron.Boatswain" = "art"             # Boatswain: its dark deck fills the squircle
 "org.gnome.Calculator" = "filled"
 "org.gnome.Epiphany" = "logo"                # Web
@@ -138,7 +141,6 @@ terminal_bottom = "#3A1A38"
 "haru-rappel_rappel" = "logo"                            # Rappel (snap)
 "io.github.amit9838.mousam" = "filled"                   # Mousam
 "io.github.kolunmi.Bazaar" = "art"                       # Bazaar: the stall fills the squircle, drawer rounded (10 Dec 2026)
-"io.github.sepehr_rs.Sudoku" = "filled"                  # Sudoku
 "io.github.shiftey.Desktop" = "filled"                   # GitHub Desktop
 "org.gimp.GIMP" = "logo"                                 # GIMP
 "org.gnome.Calendar" = "filled"                          # Calendar
@@ -355,4 +357,7 @@ plate_bottom = "#F0F0F0"
 style = "logo"
 plate_top = "#3D3846"
 plate_bottom = "#241F31"
-logo_size = 0.86
+
+[overrides."io.github.sepehr_rs.Sudoku"]  # Sudoku: uses Yaru's Sudoku drawing, like GNOME Sudoku (11 Dec 2026)
+style = "filled"
+icon = "/usr/share/icons/Yaru/256x256@2x/apps/sudoku-app.png"

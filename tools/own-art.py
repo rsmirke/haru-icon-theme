@@ -85,6 +85,12 @@ ICONS = {
     # Share Preview: the link card fills the squircle. NOTE: art/com.rafaelmardojai.SharePreview.svg then has the
     # picture's stretch changed by hand (bottom at y 84) and the two text lines moved down 6; regenerating undoes it.
     "com.rafaelmardojai.SharePreview": dict(tile=(8, 28, 120, 112), fill={1}, drop={0}, stretch={2, 3}, scale=0.9),
+    # Tally: the red counter is the squircle, screen and buttons centred
+    "ca.vlacroix.Tally": dict(tile=(8, 28, 120, 104), fill={1}, drop={0}, scale=0.85, offset=(0.294, -3.53)),
+    # Secrets: the purple safe is the squircle, door and hinges inside, centred on the dial
+    "org.gnome.World.Secrets": dict(tile=(12, 12, 116, 108), fill={1}, drop={0}, scale=0.85, offset=(0.294, 0.294)),
+    # Podcasts: the red cassette is the squircle, its tape guard on the bottom edge
+    "org.gnome.Podcasts": dict(tile=(8, 28, 120, 116), fill={1}, drop={0}, stretch={2, 3}, scale=0.95),
     # Biblioteca: the page fills the squircle, its orange spine down the left edge. NOTE: art/app.drey.Biblioteca.svg
     # then has the spine's stretch changed by hand so it runs the full height, and its rounded-fold gradient
     # replaced by a plain top-lit orange (#ff7800 -> #e66100); regenerating undoes both.
