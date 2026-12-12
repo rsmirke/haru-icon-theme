@@ -353,9 +353,10 @@ style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 
-[overrides."org.gnome.Decibels"]  # Audio Player: its flat play button, red waveform, on Yaru Music's red plate (art/, 12 Dec 2026)
+[overrides."org.gnome.Decibels"]  # Audio Player: uses Yaru's Music drawing, like GNOME Music (12 Dec 2026)
 style = "filled"
-icon = "decibels-yaru-music.png"
+icon = "/usr/share/icons/Yaru/256x256@2x/apps/music-app.png"
+# alternative kept in art/: icon = "decibels-yaru-music.png" (flat play button, red waveform)
 
 [overrides."org.gnome.Chess"]  # Chess: on a wooden chessboard (14 Nov 2026)
 style = "logo"
