@@ -48,3 +48,8 @@ corner of the photo that peeks out on the right removed, so the press can be cen
 (https://gitlab.gnome.org/World/Authenticator, GPL-3.0-or-later) and Clairvoyant's
 (https://github.com/cassidyjames/clairvoyant, GPL-3.0-or-later) own icons with their hidden
 (`display:none`) layers removed, so the plate renderer sizes them right. They stay under GPL-3.0-or-later.
+
+`decibels-yaru-music.png` (Audio Player) puts Decibels' play button and waveform
+(https://gitlab.gnome.org/GNOME/decibels, GPL-3.0-or-later), without its 3D edge and with
+the waveform in red, on the red plate and bars of Yaru's `music-app` icon (CC BY-SA 4.0).
+Because of the GPL-3.0 play button, this file is under GPL-3.0-or-later.

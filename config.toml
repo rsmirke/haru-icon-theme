@@ -353,12 +353,9 @@ style = "logo"
 plate_top = "#FFFFFF"
 plate_bottom = "#F0F0F0"
 
-[overrides."org.gnome.Decibels"]  # Audio Player: its own red-to-purple gradient
-style = "logo"
-plate_top = "#ED333B"
-plate_bottom = "#5D5AE3"
-rim_top_alpha = 0.45
-rim_bottom_alpha = 0.18
+[overrides."org.gnome.Decibels"]  # Audio Player: its flat play button, red waveform, on Yaru Music's red plate (art/, 12 Dec 2026)
+style = "filled"
+icon = "decibels-yaru-music.png"
 
 [overrides."org.gnome.Chess"]  # Chess: on a wooden chessboard (14 Nov 2026)
 style = "logo"
