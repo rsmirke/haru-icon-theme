@@ -59,11 +59,11 @@
       <path style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:299.107px;line-height:125%;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu Medium';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none;stroke-width:1;enable-background:new" d="m 328.53461,71.19446 -0.48132,1.44802 4.8863,1.95995 -4.8863,1.95996 0.48132,1.44802 6.28658,-2.66202 v -1.49189 z m 6.46511,8.80516 v 1.47728 h 7.4805 v -1.47728 z" id="path969" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccccccccccc" />
       <path style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:299.107px;line-height:125%;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu Medium';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none;stroke-width:1;enable-background:new" d="m 323.28488,239.4254 -0.28516,0.85742 2.88867,1.15821 -2.88867,1.1582 0.28516,0.85547 3.71484,-1.57422 v -0.88086 z m 3.71484,4.57422 v 0.98438 h 4 v -0.98438 z" id="path975" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccccccccccc" />
       <path id="path980" d="m 324.28488,194.4254 -0.28516,0.85742 2.88867,1.15821 -2.88867,1.1582 0.28516,0.85547 3.71484,-1.57422 v -0.88086 z m 3.71484,4.57422 v 0.98438 h 4 v -0.98438 z" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:299.107px;line-height:125%;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu Medium';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none;stroke-width:1;enable-background:new" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccccccccccc" />
-    </g><g transform="translate(86 84)">
-<path d="M0,-23 L20,-16 V1 C20,13 11,21 0,25.5 C-11,21 -20,13 -20,1 V-16 Z" fill="#000" opacity=".3" transform="translate(0 1.8)"/>
-<path d="M0,-23 L20,-16 V1 C20,13 11,21 0,25.5 C-11,21 -20,13 -20,1 V-16 Z" fill="url(#lyo2)"/>
-<path d="M0,-23 L20,-16 V1 C20,13 11,21 0,25.5 Z" fill="#000" opacity=".1"/>
-<path d="M0,-21.3 L18.4,-14.9 V1 C18.4,12 10.2,19.3 0,23.7 C-10.2,19.3 -18.4,12 -18.4,1 V-14.9 Z" fill="none" stroke="url(#lyhl)" stroke-width="1.6"/>
-<path d="M-9,3 L-2.5,9.5 L10,-4" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-9,1.5 L-2.5,8 L10,-5.5" fill="none" stroke="url(#lyck)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><g transform="translate(82 80)">
+<g transform="translate(0 1.8)" opacity=".3"><circle r="15" fill="none" stroke="#000" stroke-width="6"/><path d="M11,11 L24,24" stroke="#000" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="rotate(45)"><rect x="17" y="-4.5" width="19" height="9" rx="4.5" fill="url(#lyhandle)"/><rect x="17" y="-4.5" width="19" height="4.5" rx="2.25" fill="#fff" opacity=".18"/></g>
+<circle r="15" fill="url(#lyglass)"/>
+<path d="M-10,-4 A11,11 0 0 1 -3,-10.5" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.4" stroke-linecap="round"/>
+<circle r="15" fill="none" stroke="url(#lyring)" stroke-width="6"/>
+<circle r="17.6" fill="none" stroke="#000" stroke-opacity=".12" stroke-width=".8"/>
 </g></svg>

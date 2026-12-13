@@ -378,7 +378,7 @@ style = "logo"
 plate_top = "#3D3846"
 plate_bottom = "#241F31"
 
-[overrides."lynis"]  # Lynis: no icon of its own; Haru's black terminal with a shaded orange shield (art/, 13 Dec 2026)
+[overrides."lynis"]  # Lynis: no icon of its own; Haru's black terminal with a shaded magnifying glass (art/, 13 Dec 2026)
 style = "art"
 icon = "lynis.svg"
 art = "lynis.svg"

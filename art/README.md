@@ -55,4 +55,4 @@ the waveform in red, on the red plate and bars of Yaru's `music-app` icon (CC BY
 Because of the GPL-3.0 play button, this file is under GPL-3.0-or-later.
 
 `lynis.svg` (Lynis, which ships no icon) is the black terminal drawing (`org.gnome.Ptyxis-black.svg`,
-from Yaru's terminal, CC BY-SA 4.0) with an orange shield and tick drawn for Haru. It stays under CC BY-SA 4.0.
+from Yaru's terminal, CC BY-SA 4.0) with a magnifying glass drawn for Haru. It stays under CC BY-SA 4.0.
