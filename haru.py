@@ -719,7 +719,9 @@ def generate(args):
         if not icon and not src:
             report["missing"].append({"id": did, "name": app["name"], "why": "no Icon= line"})
             continue
-        if icon.startswith("/"):
+        if not icon or icon.startswith("/"):
+            # a path icon (snaps), or no Icon= line at all but an "icon" override (e.g. Lynis):
+            # the launcher gets a copy that names the theme's own icon
             needs_launcher = True
             icon_name = ICON_PREFIX + did.removesuffix(".desktop")
             if not src:
