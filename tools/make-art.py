@@ -120,6 +120,17 @@ ICONS = {
                                 front={"path996-5", "path17654", "path18127", "path5314", "path17771",
                                        "path17773", "path18129"}),
     "org.gnome.Builder": dict(src="builder-app", tile=(48, 52, 256, 260), extra=("path169-2-7", "g176")),
+    # GNOME Software (13 Dec 2026): the bag fills the squircle, like App Center. Its shapes sit
+    # outside the layers (extra); the triangles' inner paths are dropped because make-art would
+    # take them out of their transformed groups.
+    "org.gnome.Software": dict(src="org.gnome.Software", tile=PORTRAIT,
+                               fill_rect={"rect4158", "rect4158-26", "rect5"},
+                               drop={"rect4158-2", "rect4158-2-7", "path779-9", "path779-9-0", "path779-9-2",
+                                     "path779-9-2-0", "path779-9-2-4"},
+                               extra=("rect767-1-7-9-5-1", "path38-7-5", "path2", "path3", "path4-2",
+                                      "circle773-2-5-2-2-5", "path25", "path4", "rect767-1", "circle773-2",
+                                      "g781-5", "rect767-1-7-9-5", "path38-7", "circle773-2-5-2-2", "path20",
+                                      "path23", "path22", "path21")),
     "org.gnome.DejaDup@yaru-door": dict(src="backups-app", tile=PORTRAIT),
 }
 
