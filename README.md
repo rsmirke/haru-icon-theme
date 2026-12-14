@@ -28,6 +28,13 @@ and red dot).
 
 ![Preview on a dark and a light desktop](docs/preview.png)
 
+## GNOME Circle apps
+
+Haru also covers the apps of [GNOME Circle](https://circle.gnome.org/), each
+one either reshaped to fill the squircle or set on a plate that suits it.
+
+![GNOME Circle apps on a dark and a light desktop](docs/gnome-circle.png)
+
 ## Install
 
 You need Ubuntu (or another GNOME desktop with the Yaru icon theme installed).
