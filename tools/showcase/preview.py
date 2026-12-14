@@ -1,5 +1,5 @@
 """README preview grids: python3 tools/showcase/preview.py (writes docs/preview.png and docs/gnome-circle.png).
-Icons with their names, on a dark and on a light desktop background: 32 core apps, then 64 GNOME Circle apps."""
+Icons with their names, on a dark and on a light desktop background: 32 core apps, then 32 GNOME Circle apps."""
 from pathlib import Path
 import hicon
 from PIL import Image, ImageDraw, ImageFont
@@ -17,38 +17,23 @@ ICONS = [('org.gnome.Nautilus', 'Files'), ('org.gnome.Settings', 'Settings'), ('
          ('com.mattjakeman.ExtensionManager', 'Extension Manager'), ('org.gnome.design.AppIconPreview', 'App Icon Preview'),
          ('io.gitlab.metadatacleaner.metadatacleaner', 'Metadata Cleaner'), ('org.gnome.baobab', 'Disk Usage'),
          ('org.gnome.seahorse.Application', 'Passwords')]
-# GNOME Circle apps, alphabetical: 8 rows of 8
-CIRCLE = [('io.bassi.Amberol', 'Amberol'), ('de.haeckerfelix.AudioSharing', 'Audio Sharing'),
-          ('com.belmoussaoui.Authenticator', 'Authenticator'), ('app.drey.Biblioteca', 'Biblioteca'),
+# a selection of GNOME Circle apps, alphabetical: 4 rows of 8
+CIRCLE = [('io.bassi.Amberol', 'Amberol'), ('app.drey.Biblioteca', 'Biblioteca'),
           ('io.github.fizzyizzy05.binary', 'Binary'), ('com.rafaelmardojai.Blanket', 'Blanket'),
-          ('com.feaneron.Boatswain', 'Boatswain'), ('studio.planetpeanut.Bobby', 'Bobby'),
-          ('eu.fortysixandtwo.chessclock', 'Chess Clock'), ('org.gnome.World.Citations', 'Citations'),
-          ('com.cassidyjames.clairvoyant', 'Clairvoyant'), ('dev.geopjr.Collision', 'Collision'),
+          ('eu.fortysixandtwo.chessclock', 'Chess Clock'), ('dev.geopjr.Collision', 'Collision'),
           ('re.sonny.Commit', 'Commit'), ('io.github.ronniedroid.concessio', 'Concessio'),
-          ('com.github.huluti.Curtail', 'Curtail'), ('com.belmoussaoui.Decoder', 'Decoder'), ('app.drey.Dialect', 'Dialect'),
-          ('io.github.revisto.drum-machine', 'Drum Machine'), ('app.drey.Elastic', 'Elastic'),
-          ('org.gnome.design.Emblem', 'Emblem'), ('io.github.mrvladus.List', 'Errands'),
-          ('xyz.safeworlds.hiit', 'Exercise Timer'), ('com.github.finefindus.eyedropper', 'Eyedropper'),
+          ('com.belmoussaoui.Decoder', 'Decoder'), ('io.github.revisto.drum-machine', 'Drum Machine'),
+          ('app.drey.Elastic', 'Elastic'), ('org.gnome.design.Emblem', 'Emblem'),
+          ('io.github.mrvladus.List', 'Errands'), ('com.github.finefindus.eyedropper', 'Eyedropper'),
           ('com.github.ADBeveridge.Raider', 'File Shredder'), ('com.mardojai.ForgeSparks', 'Forge Sparks'),
           ('de.haeckerfelix.Fragments', 'Fragments'), ('dev.bragefuglseth.Fretboard', 'Fretboard'),
-          ('org.gaphor.Gaphor', 'Gaphor'), ('be.alexandervanhee.gradia', 'Gradia'), ('se.sjoerd.Graphs', 'Graphs'),
-          ('io.github.finefindus.Hieroglyphic', 'Hieroglyphic'), ('org.gnome.gitlab.YaLTeR.Identity', 'Identity'),
-          ('io.gitlab.adhami3310.Impression', 'Impression'), ('org.gnome.World.Iotas', 'Iotas'),
-          ('re.sonny.Junction', 'Junction'), ('no.bragefuglseth.Keypunch', 'Keypunch'),
-          ('info.febvre.Komikku', 'Komikku'), ('org.gnome.design.Lorem', 'Lorem'), ('org.gnome.Manuals', 'Manuals'),
-          ('io.github.seadve.Mousai', 'Mousai'), ('io.gitlab.news_flash.NewsFlash', 'NewsFlash'),
-          ('com.belmoussaoui.Obfuscate', 'Obfuscate'), ('io.github.diegoivan.pdf_metadata_editor', 'Paper Clip'),
-          ('org.gnome.World.PikaBackup', 'Pika Backup'), ('org.gnome.Podcasts', 'Podcasts'),
-          ('de.schmidhuberj.DieBahn', 'Railway'), ('org.gnome.World.Secrets', 'Secrets'),
-          ('com.pojtinger.felicitas.Sessions', 'Sessions'), ('com.rafaelmardojai.SharePreview', 'Share Preview'),
-          ('de.haeckerfelix.Shortwave', 'Shortwave'), ('org.gnome.Solanum', 'Solanum'),
-          ('io.github.sepehr_rs.Sudoku', 'Sudoku'), ('io.gitlab.adhami3310.Converter', 'Switcheroo'),
-          ('ca.vlacroix.Tally', 'Tally'), ('re.sonny.Tangram', 'Tangram'),
-          ('io.gitlab.liferooter.TextPieces', 'Text Pieces'), ('dev.geopjr.Tuba', 'Tuba'),
-          ('io.github.idevecore.Valuta', 'Valuta'), ('org.gnome.gitlab.YaLTeR.VideoTrimmer', 'Video Trimmer'),
-          ('app.drey.Warp', 'Warp'), ('com.rafaelmardojai.WebfontKitGenerator', 'Webfont Bundler'),
-          ('com.github.hugolabe.Wike', 'Wike'), ('dev.mufeed.Wordbook', 'Wordbook'),
-          ('re.sonny.Workbench', 'Workbench')]
+          ('be.alexandervanhee.gradia', 'Gradia'), ('se.sjoerd.Graphs', 'Graphs'),
+          ('io.github.finefindus.Hieroglyphic', 'Hieroglyphic'), ('org.gnome.World.Iotas', 'Iotas'),
+          ('info.febvre.Komikku', 'Komikku'), ('com.belmoussaoui.Obfuscate', 'Obfuscate'),
+          ('org.gnome.Podcasts', 'Podcasts'), ('org.gnome.World.Secrets', 'Secrets'),
+          ('com.rafaelmardojai.SharePreview', 'Share Preview'), ('io.github.sepehr_rs.Sudoku', 'Sudoku'),
+          ('re.sonny.Tangram', 'Tangram'), ('app.drey.Warp', 'Warp'),
+          ('com.rafaelmardojai.WebfontKitGenerator', 'Webfont Bundler'), ('dev.mufeed.Wordbook', 'Wordbook')]
 INSTALLED = Path.home() / '.local/share/icons/Haru/256x256/apps'
 
 def icon(key, size):

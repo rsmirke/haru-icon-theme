@@ -17,6 +17,10 @@ def haru(key, size=256, yaru_name=None, src=None):
     if style == "art":
         a = Path(os.path.expanduser(str(opts.get("art", f"{key}.svg"))))
         src = a if a.is_absolute() else ART / a
+    elif src is None and opts.get("icon"):
+        # an "icon" override picks another source image, as in the real theme
+        src = Path(os.path.expanduser(str(opts["icon"])))
+        src = src if src.is_absolute() else ART / src
     elif src is None:
         src, _ = look.resolve(yaru_name or key)
     s = h.Source(src); info = h.analyse(s.img)

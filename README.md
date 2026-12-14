@@ -31,7 +31,8 @@ and red dot).
 ## GNOME Circle apps
 
 Haru also covers the apps of [GNOME Circle](https://circle.gnome.org/), each
-one either reshaped to fill the squircle or set on a plate that suits it.
+one either reshaped to fill the squircle or set on a plate that suits it. A
+few favourites:
 
 ![GNOME Circle apps on a dark and a light desktop](docs/gnome-circle.png)
 
