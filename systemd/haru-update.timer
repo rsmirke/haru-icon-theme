@@ -1,0 +1,13 @@
+[Unit]
+Description=Look for a new Haru version (it updates at most once a month)
+
+[Timer]
+# a few minutes after you log in, then every day at noon; the script itself
+# only installs once a month, and tries again the next day if it was offline
+OnStartupSec=10min
+OnCalendar=*-*-* 12:00
+RandomizedDelaySec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

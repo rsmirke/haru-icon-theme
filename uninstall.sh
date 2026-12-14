@@ -5,10 +5,12 @@ LIB="$HOME/.local/share/haru"
 STATE="$HOME/.local/state/haru"
 UNITS="$HOME/.config/systemd/user"
 
+systemctl --user disable --now haru-update.timer 2>/dev/null
 systemctl --user disable --now haru-accent.service 2>/dev/null
 systemctl --user disable --now haru.path 2>/dev/null
-systemctl --user stop haru.service 2>/dev/null
-rm -f "$UNITS/haru.path" "$UNITS/haru.service" "$UNITS/haru-accent.service"
+systemctl --user stop haru.service haru-update.service 2>/dev/null
+rm -f "$UNITS/haru.path" "$UNITS/haru.service" "$UNITS/haru-accent.service" \
+      "$UNITS/haru-update.service" "$UNITS/haru-update.timer"
 systemctl --user daemon-reload
 
 prev="Yaru"

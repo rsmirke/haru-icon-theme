@@ -1,0 +1,8 @@
+[Unit]
+Description=Update the Haru icon theme from GitHub (once a month)
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/haru/haru-update.sh
+Nice=10

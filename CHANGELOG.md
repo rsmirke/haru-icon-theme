@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Optional monthly self-update from GitHub, chosen at install time
+  (`./install.sh --auto-update`); turn it on or off later with
+  `~/.local/share/haru/haru-update.sh on|off`.
+- README: a new picture of the GNOME Circle apps.
+
 ## 1.0.0 (17 November 2026)
 
 First public release.

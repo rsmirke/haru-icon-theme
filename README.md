@@ -55,8 +55,38 @@ git clone https://github.com/rsmirke/haru-icon-theme.git
 cd haru-icon-theme && ./install.sh
 ```
 
-The first run takes about a minute while it draws your icons. If an icon in
-the dock or app grid still looks old afterwards, log out and back in once.
+The installer asks one question: whether Haru should update itself once a
+month. Say yes and you never have to think about it again (see below). The
+first run takes about a minute while it draws your icons. If an icon in the
+dock or app grid still looks old afterwards, log out and back in once.
+
+To answer the question in advance, for example when you set up a computer for
+someone else, add `--auto-update` (or `--no-auto-update`):
+
+```bash
+./install.sh --auto-update
+```
+
+## Updates
+
+With monthly updates on, Haru checks GitHub a few minutes after you log in
+and then once a day, but installs at most once a month: the first time it
+finds the computer online in a new month, it downloads the latest version and
+installs it if it has changed. Nothing pops up and nothing needs a password.
+If there is no internet, your icons stay as they are and it tries again the
+next day. If a new version fails to install, it is undone automatically and
+skipped until a newer one comes out.
+
+```bash
+~/.local/share/haru/haru-update.sh status   # are updates on? which version?
+~/.local/share/haru/haru-update.sh now      # update right away
+~/.local/share/haru/haru-update.sh off      # stop updating by itself
+~/.local/share/haru/haru-update.sh on       # start again
+```
+
+What it did is written to `~/.local/state/haru/update.log`. Without monthly
+updates, update by hand: download the latest version as above and run
+`./install.sh` again; your settings are kept.
 
 ## Uninstall
 
@@ -64,8 +94,9 @@ the dock or app grid still looks old afterwards, log out and back in once.
 ~/.local/share/haru/uninstall.sh
 ```
 
-This removes the theme and its background helpers, undoes every launcher
-change it made and puts back the icon theme you had before.
+This removes the theme and its background helpers (monthly updates
+included), undoes every launcher change it made and puts back the icon theme
+you had before.
 
 ## How it works
 
@@ -88,7 +119,8 @@ change it made and puts back the icon theme you had before.
    snaps and AppImages) get a small override in `~/.local/share/applications`
    so the theme can reach them.
 5. Two small systemd user services rebuild the theme when apps change and
-   when you pick another accent colour in Settings.
+   when you pick another accent colour in Settings. If you chose monthly
+   updates, a third one (a timer) keeps Haru itself up to date.
 
 Brand logos (Firefox, Proton, and so on) are never shipped in this
 repository: they are drawn on your machine from the icons the apps install.
